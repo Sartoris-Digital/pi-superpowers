@@ -4,11 +4,27 @@ import { StringEnum } from "@mariozechner/pi-ai";
 import * as path from "node:path";
 import { readState, writeState, clearState, listStates, isStale } from "./state-manager-utils.js";
 import { loadRouterConfig } from "./model-router-utils.js";
+import { ensureCompatible } from "./_compat.js";
+import { getKillSwitchMode } from "./_killswitch.js";
 
 export default function (pi: ExtensionAPI) {
   let stateDir = ".pi/state";
+  let compatOk = false;
+  let isDisabled = false;
 
   pi.on("session_start", async (_event, ctx) => {
+    // Check compatibility at registration time
+    const compat = await ensureCompatible("state-manager");
+    compatOk = compat.ok;
+
+    // Check if disabled via emergency killswitch
+    isDisabled = process.env.PI_SUPERPOWERS_DISABLE === "1";
+
+    if (!compatOk || isDisabled) {
+      // Extension is disabled; tool will return no-op errors
+      return;
+    }
+
     stateDir = path.join(ctx.cwd, ".pi", "state");
     // Clean up stale states
     const config = loadRouterConfig(ctx.cwd);
@@ -40,6 +56,21 @@ export default function (pi: ExtensionAPI) {
       ),
     }),
     async execute(_toolCallId, params, _signal, _onUpdate, _ctx) {
+      // Return no-op error if extension is disabled
+      if (isDisabled) {
+        return error("state tool is disabled (PI_SUPERPOWERS_DISABLE=1)");
+      }
+
+      if (!compatOk) {
+        return error("state tool is disabled (peer compatibility check failed)");
+      }
+
+      // Enforce killswitch for write operations
+      const killswitchMode = getKillSwitchMode();
+      if (killswitchMode === "disabled" && (params.operation === "write" || params.operation === "clear")) {
+        return error(`state ${params.operation} blocked by killswitch (mode: disabled)`);
+      }
+
       switch (params.operation) {
         case "read": {
           if (!params.key) return error("key is required for read");

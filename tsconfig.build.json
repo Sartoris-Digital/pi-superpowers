@@ -1,0 +1,23 @@
+{
+  "extends": "./tsconfig.json",
+  "compilerOptions": {
+    "noEmit": false,
+    "outDir": "./dist",
+    "rootDir": "./",
+    "module": "ESNext",
+    "moduleResolution": "Bundler",
+    "target": "ES2022",
+    "declaration": false,
+    "sourceMap": false,
+    "esModuleInterop": true,
+    "skipLibCheck": true
+  },
+  "include": [
+    "scripts/cli.ts",
+    "scripts/doctor.ts",
+    "extensions/_schemas.ts",
+    "extensions/_protected-agents.ts"
+  ],
+  "exclude": ["node_modules", "dist", "tests", ".upstream-mirror"]
+}
+

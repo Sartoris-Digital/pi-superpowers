@@ -85,6 +85,13 @@
       "reason": "Design document discusses Claude primitives extensively in the translation glossary and check-script design sections",
       "reviewer": "nick@sartorisdigital.com",
       "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "RELEASE-NOTES.md",
+      "match_regex": ".",
+      "reason": "Release notes reference Claude primitives in divergence-decisions context (e.g. legacy /brainstorm slash command renaming, Skill tool absence in Pi)",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
     }
   ]
 }

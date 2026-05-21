@@ -47,6 +47,7 @@ SURFACES=(
 INLINE_DIRECTIVE_EXCLUDE=(
   "PLAN.md"
   "AGENTS.md"
+  "RELEASE-NOTES.md"
 )
 
 # Filter to existing surfaces only (some files may not exist yet).

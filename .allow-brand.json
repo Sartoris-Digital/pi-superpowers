@@ -18,8 +18,8 @@
     },
     {
       "path_glob": "RELEASE-NOTES.md",
-      "match_regex": "Anthropic|Claude|claude-",
-      "reason": "Migration notes may reference legacy Claude defaults and the obra/superpowers v5.x lineage",
+      "match_regex": "Anthropic|Claude|CLAUDE|claude-|@anthropic-ai/",
+      "reason": "Migration notes reference legacy Claude defaults, the obra/superpowers v5.x lineage, the upstream CLAUDE.md provenance file, and the @anthropic-ai/sdk transitive dependency through @mariozechner/pi-ai",
       "reviewer": "nick@sartorisdigital.com",
       "reviewed_at": "2026-05-21"
     },
