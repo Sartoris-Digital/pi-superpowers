@@ -594,13 +594,30 @@ function generateMarkdown(matrix: DiffMatrix): string {
       "| `skills/brainstorming/scripts/*` | Various upstream support files | **Do not port** | Tied to the unported server. |"
     );
   } else {
+    // Decisions live in .upstream-sync.json#missing_supporting_file_decisions (authoritative).
+    let decisions: Record<string, { decision: string; reason: string }> = {};
+    try {
+      const syncPath = path.join(ROOT, ".upstream-sync.json");
+      if (fs.existsSync(syncPath)) {
+        const sync = JSON.parse(fs.readFileSync(syncPath, "utf-8"));
+        decisions = sync.missing_supporting_file_decisions ?? {};
+      }
+    } catch {
+      // Tolerate missing/malformed sidecar — fall back to "pending".
+    }
     for (const f of missingFiles) {
-      const decision = f.path.includes("brainstorming")
-        ? "**Do not port** — not applicable in Pi"
+      const entry = decisions[f.path];
+      const decisionText = entry
+        ? entry.decision === "do-not-port"
+          ? "**Do not port**"
+          : `**${entry.decision}**`
         : "_(pending decision)_";
-      lines.push(`| \`${f.path}\` | Ships in upstream | ${decision} | |`);
+      const reasoning = entry?.reason ?? "";
+      lines.push(`| \`${f.path}\` | Ships in upstream | ${decisionText} | ${reasoning} |`);
     }
   }
+  lines.push("");
+  lines.push("Decisions for each row are stored in `.upstream-sync.json#missing_supporting_file_decisions` (authoritative). Regenerations of this file preserve those decisions automatically.");
   lines.push("");
 
   // Intentionally-not-ported

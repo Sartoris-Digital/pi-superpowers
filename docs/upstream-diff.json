@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-05-21T16:34:06.786Z",
+  "generated_at": "2026-05-21T17:01:52.391Z",
   "anchors": {
     "v5_0_0": "133a0a80c65c9f71206e31a08511fab1869354f2",
     "v5_1_0": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7"
@@ -31,7 +31,7 @@
       "scope": "agents",
       "skill": "code-reviewer",
       "class": "upstream-removed",
-      "pi_sha256": "f2f789fbe396d9a787f18b42b996c3301f1121ac9fe9e84fbee637f28f42f794",
+      "pi_sha256": "aba031372a299a5a780143139509ea0ba7ff7b9ccbe903d59575153b4493134b",
       "v5_0_0_sha256": "b17be291994b798cf34b74c5d0afcb9da92dd466453557933161cc4e7332029d"
     },
     {
@@ -95,7 +95,7 @@
       "scope": "agents",
       "skill": "issue-validator",
       "class": "pi-only",
-      "pi_sha256": "1f8f7419908b6745c7bc21db390e91a0c123b5391f8c745a8ccbd9e655e4b5e2"
+      "pi_sha256": "55933f1d2d6cc4a71ed1510c3e7ef1b8953d6b8a71035deb0b947e47f1b2d226"
     },
     {
       "path": "agents/planner.md",
@@ -354,7 +354,7 @@
       "scope": "skills",
       "skill": "brainstorming",
       "class": "tracked-both-changed",
-      "pi_sha256": "ba5cce674478fd81b0082ab44a392a906267fc27d273cab0f08be72a0cd5d0a0",
+      "pi_sha256": "536ebbd9acd8db8684d5b364de5e6edfaf13583ffbead45945aa8d870cf6d60e",
       "v5_0_0_sha256": "b3c4258ef82ace5729a46367750bd967707d3a03ff4ec7ce7b588abbd637cb38",
       "v5_1_0_sha256": "bba47904a7f6bbee3bf8a107ebbe84e65d392be683bbb898ded736b29e415f90"
     },
@@ -397,8 +397,8 @@
       "path": "skills/brainstorming/spec-document-reviewer-prompt.md",
       "scope": "skills",
       "skill": "brainstorming",
-      "class": "tracked-upstream-updated",
-      "pi_sha256": "c9a094a4c8f8b5a549db1cfd44c364e82b849e60cc9fc97ccb6068f78e28658e",
+      "class": "tracked-both-changed",
+      "pi_sha256": "6f5554e1ba9d90d19a86c1c5b5a411d0faf273157d96fe75a841f54372911c87",
       "v5_0_0_sha256": "c9a094a4c8f8b5a549db1cfd44c364e82b849e60cc9fc97ccb6068f78e28658e",
       "v5_1_0_sha256": "12cb5ed58aef41b8da6fbb505547c71ca3f5658c83b66ca6e556c936308b3189"
     },
@@ -422,7 +422,7 @@
       "scope": "skills",
       "skill": "code-review",
       "class": "pi-only",
-      "pi_sha256": "f07307499d9603f607dbc78b174c12c2ef4b0d78d94d9485e709706e438def0b"
+      "pi_sha256": "ff21ab4deb148af7d487f9cace90dfcd214f04f361d364016b03f907aa5a2264"
     },
     {
       "path": "skills/code-review/false-positives.md",
@@ -471,7 +471,7 @@
       "scope": "skills",
       "skill": "dispatching-parallel-agents",
       "class": "tracked-both-changed",
-      "pi_sha256": "418d2faa21855f28135df0c98dcbc2844feb78c62e490b27994d39a8ef0c98a8",
+      "pi_sha256": "f52a902d45cb58f9759d15692699500f38765fbf489e3f12c22334b38f6e1968",
       "v5_0_0_sha256": "c628917689ccc12ce9991615db6824d44c4fe71f8427cd959560aebe6a1a6476",
       "v5_1_0_sha256": "76806091c7f923ba2596546b19cccd98a08e57a68745df77c3a7b998fe838e2b"
     },
@@ -487,7 +487,7 @@
       "scope": "skills",
       "skill": "executing-plans",
       "class": "tracked-both-changed",
-      "pi_sha256": "182196cf33e9f56de0c9e40f586ea2aa7f11157dd1acb30812217e2c8174a354",
+      "pi_sha256": "26639ebb4019612c1b10b4e738a57ce1c19f8c0cc1b6290fe254173791ef115c",
       "v5_0_0_sha256": "a711f83fb762e2ea0fa151f598893da9911a408895c91cc7a7e0770dd59a27b3",
       "v5_1_0_sha256": "e2102f11631433939f162d383d769f8257d859d6639e0e14969cda3ef0a95eca"
     },
@@ -502,8 +502,8 @@
       "path": "skills/finishing-a-development-branch/SKILL.md",
       "scope": "skills",
       "skill": "finishing-a-development-branch",
-      "class": "tracked-upstream-updated",
-      "pi_sha256": "dd2f82c6dc8582b621f9eb57fcb65f557f88eadf872727ac81d0840ae12c504e",
+      "class": "tracked-both-changed",
+      "pi_sha256": "86b4d3c5a192f32fec351e95772e86bf7da0bf827b70cf2b0ba4c774e51354fd",
       "v5_0_0_sha256": "dd2f82c6dc8582b621f9eb57fcb65f557f88eadf872727ac81d0840ae12c504e",
       "v5_1_0_sha256": "5c8d4b59aedb14c94e2f5d787a3265e858e8f53d4ceffe7ff1c15878a52b0e91"
     },
@@ -539,8 +539,8 @@
       "path": "skills/receiving-code-review/SKILL.md",
       "scope": "skills",
       "skill": "receiving-code-review",
-      "class": "tracked-clean",
-      "pi_sha256": "c9382e92b8f32363566068ecfed19d3b2651eaf40d3942b24840f839dedfc406",
+      "class": "tracked-with-local-edits",
+      "pi_sha256": "ce9631715543dd92e388cabb62cb8196c1ad0888789c65578dc5726ce0c7a324",
       "v5_0_0_sha256": "c9382e92b8f32363566068ecfed19d3b2651eaf40d3942b24840f839dedfc406",
       "v5_1_0_sha256": "c9382e92b8f32363566068ecfed19d3b2651eaf40d3942b24840f839dedfc406"
     },
@@ -549,7 +549,7 @@
       "scope": "skills",
       "skill": "requesting-code-review",
       "class": "tracked-both-changed",
-      "pi_sha256": "59e077662a127b929b16137383739734ad87dfae4e633d4488fc13bce2259971",
+      "pi_sha256": "d48918aa7b8b523a85d7cae6df2524a330a1589f817237a7ca344612660d0011",
       "v5_0_0_sha256": "1c9e975642c859c407bc4bbc9c06a171bf9ff88267300def1e02f46047ca5ad9",
       "v5_1_0_sha256": "5a3a44a3667800e2dc836829c6b92fada51e6dc58ac144ec05fe59f47d6bcd84"
     },
@@ -595,7 +595,7 @@
       "scope": "skills",
       "skill": "subagent-driven-development",
       "class": "tracked-both-changed",
-      "pi_sha256": "4322255412125e7c0fdcdc42d265e5f86fded7118ae1603d2074ecc7b9eb6347",
+      "pi_sha256": "1c5ab73db3312bccc93b05f6fa7874ed567ada23e8d1ef84c9d55ef9049d1e31",
       "v5_0_0_sha256": "bb09d067ab620b7f4e5024f2ea8e3cfd7c9fefb29e37b29790e735a3ed3b59ea",
       "v5_1_0_sha256": "905a2b9be59b734dbe166525ad31dcaaf712a75926135adee1f554557aba5744"
     },
@@ -771,7 +771,7 @@
       "scope": "skills",
       "skill": "using-git-worktrees",
       "class": "tracked-both-changed",
-      "pi_sha256": "049ccf338ca01073b4ac7a98be8d80d121ad95ad29fd06689f4a8fae24d791f1",
+      "pi_sha256": "36e07000f062f53ee0aec5d9b136702f070036a1c67405b31b248900c1a190cb",
       "v5_0_0_sha256": "de9dcde34840eee074047ec327d4ea6ca4954c5a73a6d874dc48f25fe46c9e7c",
       "v5_1_0_sha256": "085a45ee3de432bdb2768011591d9a882cb6c759e2317f379226451c5618fe8e"
     },
@@ -780,7 +780,7 @@
       "scope": "skills",
       "skill": "using-superpowers",
       "class": "tracked-both-changed",
-      "pi_sha256": "b2782f23e3d8f6f4092b580fb2003e08deecdb5be9cf3aee358e3c28741bb257",
+      "pi_sha256": "5caa23a4d5bbba254fa19b71acc7d404b6522f3a73b86228496da2adb227013c",
       "v5_0_0_sha256": "e243d086576164f73ae92df052150a34728b873e9f3aaf5b736e234866b7e2f1",
       "v5_1_0_sha256": "316e29381219adf0cac62190c67aeabf427d6e6e5f2735541d502b3d339be7aa"
     },
@@ -811,7 +811,7 @@
       "scope": "skills",
       "skill": "using-superpowers",
       "class": "pi-only",
-      "pi_sha256": "8b881fe6a88723442d86425117b28e30f36aea3331ba1d53ee2a5928e75e27c4"
+      "pi_sha256": "93eb92bedf94d91250ad9627685fa6130dc4fa7ab88fd79dd138cf08fa0c409e"
     },
     {
       "path": "skills/verification-before-completion/SKILL.md",
@@ -827,7 +827,7 @@
       "scope": "skills",
       "skill": "writing-plans",
       "class": "tracked-both-changed",
-      "pi_sha256": "09b397bd54d5a018b90bb0e2a717f85287dce35cb2b6ac9d74d4437c1355d7a9",
+      "pi_sha256": "4c5e519bd59252e984bd331b608e11820cea1c520c31f8b2075b4139c539e1b0",
       "v5_0_0_sha256": "36f2e3326b92a417f8dd60d123c68d06e9e0b7362e439fe839d4b78ad7c55cfd",
       "v5_1_0_sha256": "4fd4627d2c02367879c0307d7249270bed633317ff9be82e926a6d57bf5d331b"
     },
@@ -835,8 +835,8 @@
       "path": "skills/writing-plans/plan-document-reviewer-prompt.md",
       "scope": "skills",
       "skill": "writing-plans",
-      "class": "tracked-upstream-updated",
-      "pi_sha256": "925545528381a1fafea3e9f78132213726a908113e161a67f33bc1b15338e314",
+      "class": "tracked-both-changed",
+      "pi_sha256": "9d8d66212006c8fef7ae67caa336a06d2e4f119d197055b85f842a5a67c61efa",
       "v5_0_0_sha256": "925545528381a1fafea3e9f78132213726a908113e161a67f33bc1b15338e314",
       "v5_1_0_sha256": "6fce2aa83c63715697e9dd86050c820716100b91efbd9f12bab8477ecc060256"
     },
@@ -844,8 +844,8 @@
       "path": "skills/writing-skills/SKILL.md",
       "scope": "skills",
       "skill": "writing-skills",
-      "class": "tracked-upstream-updated",
-      "pi_sha256": "d83a09d6a1c6976f6cc2f40addeae653a4a6eb5903097ebc365d90242e00e379",
+      "class": "tracked-both-changed",
+      "pi_sha256": "ee4c6e375adaae85f201b798839f526a608b0a72064114f99d16612a50aaec4c",
       "v5_0_0_sha256": "d83a09d6a1c6976f6cc2f40addeae653a4a6eb5903097ebc365d90242e00e379",
       "v5_1_0_sha256": "38ba648975ae6ba512d6695676f146163db61a496b867f716f4bdfb0ee3aca3e"
     },
@@ -896,8 +896,8 @@
       "path": "skills/writing-skills/testing-skills-with-subagents.md",
       "scope": "skills",
       "skill": "writing-skills",
-      "class": "tracked-clean",
-      "pi_sha256": "c711346852c911b24a84aa161e0cff06a4cd7f4e2fa9e9c0a266cead5afcbade",
+      "class": "tracked-with-local-edits",
+      "pi_sha256": "92b495ac4c224606ca1e985c5b315ebd487534d1de99d297a397198abe31dc49",
       "v5_0_0_sha256": "c711346852c911b24a84aa161e0cff06a4cd7f4e2fa9e9c0a266cead5afcbade",
       "v5_1_0_sha256": "c711346852c911b24a84aa161e0cff06a4cd7f4e2fa9e9c0a266cead5afcbade"
     }
@@ -1256,7 +1256,7 @@
         "skills/brainstorming/scripts/server.cjs": "upstream-only-new",
         "skills/brainstorming/scripts/start-server.sh": "upstream-only-new",
         "skills/brainstorming/scripts/stop-server.sh": "upstream-only-new",
-        "skills/brainstorming/spec-document-reviewer-prompt.md": "tracked-upstream-updated",
+        "skills/brainstorming/spec-document-reviewer-prompt.md": "tracked-both-changed",
         "skills/brainstorming/visual-companion.md": "missing-supporting-file"
       }
     },
@@ -1328,9 +1328,9 @@
     },
     "skills:finishing-a-development-branch": {
       "scope": "skills",
-      "dominant_class": "tracked-upstream-updated",
+      "dominant_class": "tracked-both-changed",
       "file_classes": {
-        "skills/finishing-a-development-branch/SKILL.md": "tracked-upstream-updated"
+        "skills/finishing-a-development-branch/SKILL.md": "tracked-both-changed"
       }
     },
     "skills:learner": {
@@ -1363,9 +1363,9 @@
     },
     "skills:receiving-code-review": {
       "scope": "skills",
-      "dominant_class": "tracked-clean",
+      "dominant_class": "tracked-with-local-edits",
       "file_classes": {
-        "skills/receiving-code-review/SKILL.md": "tracked-clean"
+        "skills/receiving-code-review/SKILL.md": "tracked-with-local-edits"
       }
     },
     "skills:requesting-code-review": {
@@ -1485,20 +1485,20 @@
       "dominant_class": "tracked-both-changed",
       "file_classes": {
         "skills/writing-plans/SKILL.md": "tracked-both-changed",
-        "skills/writing-plans/plan-document-reviewer-prompt.md": "tracked-upstream-updated"
+        "skills/writing-plans/plan-document-reviewer-prompt.md": "tracked-both-changed"
       }
     },
     "skills:writing-skills": {
       "scope": "skills",
-      "dominant_class": "missing-supporting-file",
+      "dominant_class": "tracked-both-changed",
       "file_classes": {
-        "skills/writing-skills/SKILL.md": "tracked-upstream-updated",
+        "skills/writing-skills/SKILL.md": "tracked-both-changed",
         "skills/writing-skills/anthropic-best-practices.md": "tracked-upstream-updated",
         "skills/writing-skills/examples/CLAUDE_MD_TESTING.md": "missing-supporting-file",
         "skills/writing-skills/graphviz-conventions.dot": "tracked-clean",
         "skills/writing-skills/persuasion-principles.md": "tracked-clean",
         "skills/writing-skills/render-graphs.js": "missing-supporting-file",
-        "skills/writing-skills/testing-skills-with-subagents.md": "tracked-clean"
+        "skills/writing-skills/testing-skills-with-subagents.md": "tracked-with-local-edits"
       }
     }
   }

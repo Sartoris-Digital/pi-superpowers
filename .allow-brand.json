@@ -1,11 +1,11 @@
 {
   "schema_version": 1,
-  "description": "Central brand allowlist for scripts/check-anthropic-refs.sh. Inline <!-- allow-brand: ... --> directives in skill content are NOT supported and will FAIL the check (treated as poisoning per PLAN step 23).",
+  "description": "Central brand allowlist for scripts/check-anthropic-refs.sh. Inline <!-- allow-brand: ... --> directives in skill content are NOT supported and will FAIL the check (treated as poisoning per PLAN step 23). Each entry: path_glob + match_regex + reason + reviewer + reviewed_at.",
   "rules": [
     {
       "path_glob": "README.md",
-      "match_regex": "obra/superpowers|Jesse Vincent|Anthropic|Claude Code|Claude (Haiku|Sonnet|Opus)|claude-(haiku|sonnet|opus)-",
-      "reason": "Credits section + tier-table model-ID examples are explicitly allowed",
+      "match_regex": "obra/superpowers|Jesse Vincent|Anthropic|Claude|claude-(haiku|sonnet|opus)-",
+      "reason": "Credits section, tier-table model-ID examples, and provider-options documentation explicitly allow brand references",
       "reviewer": "nick@sartorisdigital.com",
       "reviewed_at": "2026-05-21"
     },
@@ -25,15 +25,36 @@
     },
     {
       "path_glob": "AGENTS.md",
-      "match_regex": "Anthropic|Claude",
-      "reason": "Contributor guidelines may reference Claude Code as one supported harness without making it required",
+      "match_regex": "Anthropic|Claude|CLAUDE\\.md",
+      "reason": "Contributor guidelines reference obra/superpowers's CLAUDE.md (the upstream provenance file) and Claude primitives in translation-discussion context",
       "reviewer": "nick@sartorisdigital.com",
       "reviewed_at": "2026-05-21"
     },
     {
       "path_glob": "docs/PI-TRANSLATION.md",
-      "match_regex": "Claude|Anthropic|claude-",
+      "match_regex": "Claude|CLAUDE|Anthropic|claude-",
       "reason": "Translation glossary explicitly names Claude primitives as the source side of the mapping",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "docs/UPSTREAM-DIFF.md",
+      "match_regex": "Claude|CLAUDE|Anthropic|claude-",
+      "reason": "Diff matrix discusses Claude primitives in tracking upstream changes; includes CLAUDE.md references for files not ported",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "docs/EVENT-LOG.md",
+      "match_regex": "Claude|Anthropic",
+      "reason": "Event-log spec may reference Claude primitives in regression-event documentation",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "docs/RUNBOOK.md",
+      "match_regex": "claude-(haiku|sonnet|opus)-|Claude|Anthropic",
+      "reason": "Runbook discusses Claude primitives in legacy-migration, schema-violation, and translation-reference contexts",
       "reviewer": "nick@sartorisdigital.com",
       "reviewed_at": "2026-05-21"
     },
@@ -45,9 +66,86 @@
       "reviewed_at": "2026-05-21"
     },
     {
-      "path_glob": "PLAN.md",
-      "match_regex": "Claude|Anthropic|claude-",
-      "reason": "Planning document - references Claude primitives in design discussion. Will be replaced by RELEASE-NOTES at port completion.",
+      "path_glob": "skills/using-superpowers/references/pi-tools.md",
+      "match_regex": "Claude Code|Claude",
+      "reason": "Pi tool-mapping reference: by design lists Claude Code primitives as the source vocabulary",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "skills/using-superpowers/SKILL.md",
+      "match_regex": "Claude Code tool names|claude-(haiku|sonnet|opus)-",
+      "reason": "Translation discussion + tier-table model-ID examples (Pi can use any provider; Claude shown as one valid default)",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "skills/code-review/SKILL.md",
+      "match_regex": "claude-(haiku|sonnet|opus)-|defaults to Claude|Claude models",
+      "reason": "Pi-only skill: model tiers default to Claude SKUs but support any provider via .pi/superpowers.json. Section is explicit about provider neutrality.",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "skills/code-review/model-config.md",
+      "match_regex": "Claude|claude-(haiku|sonnet|opus)-|Anthropic",
+      "reason": "Provider-specific configuration documentation. Includes Claude as one of several supported providers (GPT, Gemini, local).",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "skills/troubleshooting/SKILL.md",
+      "match_regex": "claude-(haiku|sonnet|opus)-",
+      "reason": "Pi-only skill: tier table shows Claude SKUs as the default, but the upstream config layer makes this provider-agnostic",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "skills/security-review/SKILL.md",
+      "match_regex": "claude-(haiku|sonnet|opus)-",
+      "reason": "Pi-only skill: tier table shows Claude SKUs as the default, provider-agnostic via config",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "skills/brainstorming/SKILL.md",
+      "match_regex": "upstream Claude Code superpowers",
+      "reason": "Documents that the visual companion exists upstream but is intentionally not available in Pi — translation-discussion context",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "skills/writing-skills/anthropic-best-practices.md",
+      "match_regex": ".",
+      "reason": "File is a verbatim citation of Anthropic's published skill-authoring best practices. Filename is a deliberate attribution.",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "skills/writing-skills/SKILL.md",
+      "match_regex": "Anthropic's official",
+      "reason": "Deliberate citation pointing at anthropic-best-practices.md (the upstream attributed-citation file)",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": ".allow-brand.json",
+      "match_regex": "Claude|Anthropic|anthropic",
+      "reason": "Allowlist file references the brand strings it's allowlisting",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "agents/*.md",
+      "match_regex": "claude-(haiku|sonnet|opus)-",
+      "reason": "Bundled agent frontmatter defaults to Claude SKUs alongside tier alias. .pi/superpowers.json overrides at runtime; no Claude credentials are required if user reconfigures the tier->model map.",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "extensions/model-router-utils.ts",
+      "match_regex": "claude-(haiku|sonnet|opus)-",
+      "reason": "Bundled tier defaults map to Claude SKUs as one valid provider choice; .pi/superpowers.json overrides at runtime",
       "reviewer": "nick@sartorisdigital.com",
       "reviewed_at": "2026-05-21"
     }

@@ -1,0 +1,90 @@
+{
+  "schema_version": 1,
+  "description": "Allowlist for scripts/check-claude-primitives.ts. Each entry exempts a specific line context where naming a Claude primitive is correct documentation rather than a translation error. Inline directives are NOT supported (path-glob entries only). See PLAN.md step 28.",
+  "rules": [
+    {
+      "path_glob": "skills/using-superpowers/references/pi-tools.md",
+      "match_regex": ".",
+      "reason": "Pi tool-mapping reference: by design lists Claude primitives in the left column as the source of the translation",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "docs/PI-TRANSLATION.md",
+      "match_regex": ".",
+      "reason": "Canonical translation glossary: by design lists Claude primitives as the source side of every mapping",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "docs/UPSTREAM-DIFF.md",
+      "match_regex": ".",
+      "reason": "Diff matrix: may reference Claude tool names when discussing what changed upstream",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "docs/EVENT-LOG.md",
+      "match_regex": ".",
+      "reason": "Event-log spec: lists primitive names in regression-event documentation",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "skills/using-git-worktrees/SKILL.md",
+      "match_regex": "EnterWorktree|ExitWorktree",
+      "reason": "Explicitly documents that Pi has no native worktree tool (no `EnterWorktree`/`ExitWorktree` primitive); the names are quoted only in translation-discussion prose, never invoked",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "skills/finishing-a-development-branch/SKILL.md",
+      "match_regex": "EnterWorktree|ExitWorktree",
+      "reason": "Same as using-git-worktrees: translation-discussion mentions only",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "skills/subagent-driven-development/SKILL.md",
+      "match_regex": "`Task`",
+      "reason": "Pi Platform Notes section explicitly tells the agent 'replace all `Task` references with `subagent`' — naming the Claude primitive is part of the translation instruction",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "scripts/check-claude-primitives.ts",
+      "match_regex": ".",
+      "reason": "The checker source itself contains the closed list of Claude primitives as constant data",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "extensions/_schemas.ts",
+      "match_regex": ".",
+      "reason": "Schema source may reference primitive names in tool-allowlist context for validation",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "extensions/subagent.ts",
+      "match_regex": ".",
+      "reason": "Translation/interop layer: case statements match BOTH Pi lowercase names AND Claude Code PascalCase names so child agents using either convention can display correctly",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "AGENTS.md",
+      "match_regex": ".",
+      "reason": "Contributor guidelines document the Claude-to-Pi translation enforced by the primitive check; explicitly references primitive names in discussion context",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "PLAN.md",
+      "match_regex": ".",
+      "reason": "Design document discusses Claude primitives extensively in the translation glossary and check-script design sections",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    }
+  ]
+}

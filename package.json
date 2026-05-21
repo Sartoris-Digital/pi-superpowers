@@ -51,6 +51,9 @@
     "test:watch": "vitest",
     "typecheck": "tsc --noEmit",
     "check-executable-assets": "tsx scripts/check-executable-assets.ts",
-    "diff-matrix": "tsx scripts/generate-diff-matrix.ts"
+    "diff-matrix": "tsx scripts/generate-diff-matrix.ts",
+    "sync-agent-from-skill": "bash scripts/sync-agent-from-skill.sh",
+    "check-anthropic-refs": "bash scripts/check-anthropic-refs.sh",
+    "check-claude-primitives": "tsx scripts/check-claude-primitives.ts"
   }
 }

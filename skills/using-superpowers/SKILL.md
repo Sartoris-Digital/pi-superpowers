@@ -19,25 +19,23 @@ This is not negotiable. This is not optional. You cannot rationalize your way ou
 
 Superpowers skills override default system prompt behavior, but **user instructions always take precedence**:
 
-1. **User's explicit instructions** (CLAUDE.md, GEMINI.md, AGENTS.md, direct requests) — highest priority
+1. **User's explicit instructions** (`AGENTS.md`, direct requests) — highest priority
 2. **Superpowers skills** — override default system behavior where they conflict
 3. **Default system prompt** — lowest priority
 
-If CLAUDE.md, GEMINI.md, or AGENTS.md says "don't use TDD" and a skill says "always use TDD," follow the user's instructions. The user is in control.
+If `AGENTS.md` says "don't use TDD" and a skill says "always use TDD," follow the user's instructions. The user is in control.
 
 ## How to Access Skills
 
-**In Claude Code:** Use the `Skill` tool. When you invoke a skill, its content is loaded and presented to you—follow it directly. Never use the Read tool on skill files.
+**In Pi:** Skills are auto-triggered when their description matches your intent. You can also invoke any skill explicitly via its `/skill-name` slash prompt. Skill content is delivered to you directly — do not `read` the SKILL.md file yourself; just follow the instructions when they arrive.
 
-**In Gemini CLI:** Skills activate via the `activate_skill` tool. Gemini loads skill metadata at session start and activates the full content on demand.
-
-**In Pi:** Skills are auto-triggered based on their description matching your intent. You can also invoke them via `/skill-name` slash commands.
-
-**In other environments:** Check your platform's documentation for how skills are loaded.
+When this skill itself loads, the bootstrap extension has already injected its content into the session, so you have it without doing anything special.
 
 ## Platform Adaptation
 
-Skills use Claude Code tool names. Non-CC platforms: see `references/codex-tools.md` (Codex) for tool equivalents. Gemini CLI users get the tool mapping loaded automatically via GEMINI.md. Pi users: tool equivalents are injected automatically via the bootstrap extension.
+Skills were originally authored against Claude Code tool names. Pi uses lowercase equivalents (`read`, `write`, `edit`, `bash`, `grep`, `find`, `subagent`, `state`, …). When a skill mentions a Claude Code primitive, consult `references/pi-tools.md` for the Pi equivalent.
+
+Other harness tool maps (Copilot, Codex, Gemini) live upstream and are intentionally not bundled in Pi.
 
 # Using Skills
 
@@ -48,30 +46,30 @@ Skills use Claude Code tool names. Non-CC platforms: see `references/codex-tools
 ```dot
 digraph skill_flow {
     "User message received" [shape=doublecircle];
-    "About to EnterPlanMode?" [shape=doublecircle];
+    "About to start planning?" [shape=doublecircle];
     "Already brainstormed?" [shape=diamond];
     "Invoke brainstorming skill" [shape=box];
     "Might any skill apply?" [shape=diamond];
-    "Invoke Skill tool" [shape=box];
+    "Invoke skill (slash prompt or auto-trigger)" [shape=box];
     "Announce: 'Using [skill] to [purpose]'" [shape=box];
     "Has checklist?" [shape=diamond];
-    "Create TodoWrite todo per item" [shape=box];
+    "Track each item as a todo" [shape=box];
     "Follow skill exactly" [shape=box];
     "Respond (including clarifications)" [shape=doublecircle];
 
-    "About to EnterPlanMode?" -> "Already brainstormed?";
+    "About to start planning?" -> "Already brainstormed?";
     "Already brainstormed?" -> "Invoke brainstorming skill" [label="no"];
     "Already brainstormed?" -> "Might any skill apply?" [label="yes"];
     "Invoke brainstorming skill" -> "Might any skill apply?";
 
     "User message received" -> "Might any skill apply?";
-    "Might any skill apply?" -> "Invoke Skill tool" [label="yes, even 1%"];
+    "Might any skill apply?" -> "Invoke skill (slash prompt or auto-trigger)" [label="yes, even 1%"];
     "Might any skill apply?" -> "Respond (including clarifications)" [label="definitely not"];
-    "Invoke Skill tool" -> "Announce: 'Using [skill] to [purpose]'";
+    "Invoke skill (slash prompt or auto-trigger)" -> "Announce: 'Using [skill] to [purpose]'";
     "Announce: 'Using [skill] to [purpose]'" -> "Has checklist?";
-    "Has checklist?" -> "Create TodoWrite todo per item" [label="yes"];
+    "Has checklist?" -> "Track each item as a todo" [label="yes"];
     "Has checklist?" -> "Follow skill exactly" [label="no"];
-    "Create TodoWrite todo per item" -> "Follow skill exactly";
+    "Track each item as a todo" -> "Follow skill exactly";
 }
 ```
 
@@ -116,9 +114,9 @@ The skill itself tells you which.
 
 Instructions say WHAT, not HOW. "Add X" or "Fix Y" doesn't mean skip workflows.
 
-## New Agents
+## Pi Agents
 
-These agents are available via the `subagent` tool:
+These agents are available via the `subagent` extension:
 
 | Agent | Tier | Purpose |
 |-------|------|---------|
@@ -129,6 +127,9 @@ These agents are available via the `subagent` tool:
 | researcher | standard | External documentation and API reference lookup |
 | scientist | standard | Data analysis, hypothesis testing |
 | vision | standard | Visual analysis of screenshots and mockups |
+| worker | standard | General-capability implementer (Pi's `general-purpose` equivalent) |
+
+Dispatch with `subagent` (single, parallel, or chain mode) — see `references/pi-tools.md` for the JSON shapes.
 
 ## Tier System
 
@@ -152,8 +153,8 @@ Override via `.pi/superpowers.json`:
 ```
 
 Pass tiers explicitly in subagent dispatch:
-```
-subagent({ agent: "worker", task: "...", tier: "standard" })
+```json
+{ "agent": "worker", "task": "...", "tier": "standard" }
 ```
 
 ## Execution Strategies
@@ -197,13 +198,13 @@ The `verification-before-completion` skill dispatches the architect agent at dif
 
 ## State Management
 
-The `state` tool provides persistent state for execution modes:
+The `state` extension provides persistent state for execution modes:
 
 ```
-state read <key>       — Read state
+state read <key>        — Read state
 state write <key> {...} — Write state
-state clear <key>      — Delete state
-state list             — List all active states
+state clear <key>       — Delete state
+state list              — List all active states
 ```
 
 Used by autopilot, ralph, ecomode, and the persistence engine.

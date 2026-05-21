@@ -112,7 +112,7 @@ When this glossary is applied to a specific skill, log the change here. (Populat
 
 | Skill | Primitives replaced | Notes |
 |---|---|---|
-| _(none yet)_ | | |
+| `dispatching-parallel-agents` | `Task(...)` → `subagent({tasks:[...]})` in "Dispatch in Parallel" code block | v5.1.0 Overview paragraph added; Pi sections (Independence Analysis, Background vs. Foreground, Tier Routing, Pi Platform Notes) preserved |
 
 ## References
 

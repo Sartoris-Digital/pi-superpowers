@@ -789,7 +789,7 @@
         "skills/brainstorming/scripts/server.cjs": "upstream-only-new",
         "skills/brainstorming/scripts/start-server.sh": "upstream-only-new",
         "skills/brainstorming/scripts/stop-server.sh": "upstream-only-new",
-        "skills/brainstorming/spec-document-reviewer-prompt.md": "tracked-upstream-updated",
+        "skills/brainstorming/spec-document-reviewer-prompt.md": "tracked-both-changed",
         "skills/brainstorming/visual-companion.md": "missing-supporting-file"
       }
     },
@@ -861,9 +861,9 @@
     },
     "skills:finishing-a-development-branch": {
       "scope": "skills",
-      "dominant_class": "tracked-upstream-updated",
+      "dominant_class": "tracked-both-changed",
       "file_classes": {
-        "skills/finishing-a-development-branch/SKILL.md": "tracked-upstream-updated"
+        "skills/finishing-a-development-branch/SKILL.md": "tracked-both-changed"
       }
     },
     "skills:learner": {
@@ -896,9 +896,9 @@
     },
     "skills:receiving-code-review": {
       "scope": "skills",
-      "dominant_class": "tracked-clean",
+      "dominant_class": "tracked-with-local-edits",
       "file_classes": {
-        "skills/receiving-code-review/SKILL.md": "tracked-clean"
+        "skills/receiving-code-review/SKILL.md": "tracked-with-local-edits"
       }
     },
     "skills:requesting-code-review": {
@@ -1018,22 +1018,42 @@
       "dominant_class": "tracked-both-changed",
       "file_classes": {
         "skills/writing-plans/SKILL.md": "tracked-both-changed",
-        "skills/writing-plans/plan-document-reviewer-prompt.md": "tracked-upstream-updated"
+        "skills/writing-plans/plan-document-reviewer-prompt.md": "tracked-both-changed"
       }
     },
     "skills:writing-skills": {
       "scope": "skills",
-      "dominant_class": "missing-supporting-file",
+      "dominant_class": "tracked-both-changed",
       "file_classes": {
-        "skills/writing-skills/SKILL.md": "tracked-upstream-updated",
+        "skills/writing-skills/SKILL.md": "tracked-both-changed",
         "skills/writing-skills/anthropic-best-practices.md": "tracked-upstream-updated",
         "skills/writing-skills/examples/CLAUDE_MD_TESTING.md": "missing-supporting-file",
         "skills/writing-skills/graphviz-conventions.dot": "tracked-clean",
         "skills/writing-skills/persuasion-principles.md": "tracked-clean",
         "skills/writing-skills/render-graphs.js": "missing-supporting-file",
-        "skills/writing-skills/testing-skills-with-subagents.md": "tracked-clean"
+        "skills/writing-skills/testing-skills-with-subagents.md": "tracked-with-local-edits"
       }
     }
+  },
+  "missing_supporting_file_decisions": {
+    "skills/brainstorming/visual-companion.md": { "decision": "do-not-port", "reason": "visual companion unavailable in Pi", "decided_at": "2026-05-21" },
+    "skills/systematic-debugging/CREATION-LOG.md": { "decision": "do-not-port", "reason": "author reference example, not load-bearing for skill operation", "decided_at": "2026-05-21" },
+    "skills/systematic-debugging/test-academic.md": { "decision": "do-not-port", "reason": "upstream pressure-test fixture, not skill content", "decided_at": "2026-05-21" },
+    "skills/systematic-debugging/test-pressure-1.md": { "decision": "do-not-port", "reason": "upstream pressure-test fixture", "decided_at": "2026-05-21" },
+    "skills/systematic-debugging/test-pressure-2.md": { "decision": "do-not-port", "reason": "upstream pressure-test fixture", "decided_at": "2026-05-21" },
+    "skills/systematic-debugging/test-pressure-3.md": { "decision": "do-not-port", "reason": "upstream pressure-test fixture", "decided_at": "2026-05-21" },
+    "skills/using-superpowers/references/codex-tools.md": { "decision": "do-not-port", "reason": "no Codex harness adaptation in Pi", "decided_at": "2026-05-21" },
+    "skills/writing-skills/examples/CLAUDE_MD_TESTING.md": { "decision": "do-not-port", "reason": "Pi reads AGENTS.md, not CLAUDE.md; equivalent campaign would be separate", "decided_at": "2026-05-21" },
+    "skills/writing-skills/render-graphs.js": { "decision": "do-not-port", "reason": "executable Node helper, not load-bearing; fetch from upstream if needed", "decided_at": "2026-05-21" }
+  },
+  "upstream_only_new_decisions": {
+    "skills/brainstorming/scripts/frame-template.html": { "decision": "skip", "reason": "brainstorm-server component (visual companion not in Pi)", "decided_at": "2026-05-21" },
+    "skills/brainstorming/scripts/helper.js": { "decision": "skip", "reason": "brainstorm-server component", "decided_at": "2026-05-21" },
+    "skills/brainstorming/scripts/server.cjs": { "decision": "skip", "reason": "brainstorm-server component", "decided_at": "2026-05-21" },
+    "skills/brainstorming/scripts/start-server.sh": { "decision": "skip", "reason": "brainstorm-server component", "decided_at": "2026-05-21" },
+    "skills/brainstorming/scripts/stop-server.sh": { "decision": "skip", "reason": "brainstorm-server component", "decided_at": "2026-05-21" },
+    "skills/using-superpowers/references/copilot-tools.md": { "decision": "skip", "reason": "no Copilot harness adaptation in Pi", "decided_at": "2026-05-21" },
+    "skills/using-superpowers/references/gemini-tools.md": { "decision": "skip", "reason": "no Gemini harness adaptation in Pi", "decided_at": "2026-05-21" }
   },
   "diverged_decisions": {
     "code-reviewer-agent": {

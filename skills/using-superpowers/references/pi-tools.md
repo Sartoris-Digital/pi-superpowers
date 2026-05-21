@@ -1,25 +1,26 @@
 # Pi Platform Tool Mapping
 
-This table maps Claude Code tool names (used in skill documentation) to their Pi platform equivalents.
+This table maps Claude Code tool names (the source vocabulary used by `obra/superpowers` skill content) to their Pi equivalents. The Pi runtime exposes tools via `@mariozechner/pi-coding-agent` (lowercase built-ins) plus extension-registered tools shipped by this package. See `docs/PI-TRANSLATION.md` for the canonical glossary.
 
-| Claude Code Tool | Pi Equivalent | Notes |
-|------------------|---------------|-------|
-| `Task` | `subagent` | Use `subagent({ agent: "worker", task: "..." })` |
-| `Agent` | `subagent` (parallel mode) | Use `subagent({ tasks: [...] })` for parallel dispatch |
-| `Skill` | Auto-triggered / `/skill-name` | Skills match on description; slash commands also work |
-| `TodoWrite` | `TodoWrite` | Same tool, no change needed |
-| `Read` | `Read` | Same tool, no change needed |
-| `Write` | `Write` | Same tool, no change needed |
-| `Edit` | `Edit` | Same tool, no change needed |
-| `Bash` | `Bash` | Same tool, no change needed |
-| `Glob` | `Glob` | Same tool, no change needed |
-| `Grep` | `Grep` | Same tool, no change needed |
-| `EnterWorktree` | N/A | Use `git worktree add` via Bash instead |
-| `ExitWorktree` | N/A | Use `git worktree remove` via Bash instead |
+| Claude Code primitive | Pi equivalent | Notes |
+|---|---|---|
+| Task | subagent | `subagent({ agent: "worker", task: "..." })` |
+| Agent (parallel dispatch) | subagent (parallel mode) | `subagent({ tasks: [...] })` |
+| Skill (skill invocation) | Auto-triggered or `/skill-name` | Pi loads skills from `./skills`; users invoke via slash prompts |
+| TodoWrite | (inline) | Pi has no structured-todo primitive; ask the user inline |
+| Read | read | File read by absolute path |
+| Write | write | Create or overwrite file |
+| Edit | edit | Exact-string replacement |
+| Bash | bash | Shell command execution |
+| Glob | find | Pi uses `find` for path-pattern enumeration |
+| Grep | grep | Content search |
+| EnterWorktree / ExitWorktree | n/a | Pi has no native worktree tool; use `git worktree` via `bash` |
+| AskUserQuestion | (inline question) | No Pi structured-question primitive; ask inline |
+| WebFetch / WebSearch | (via `bash` or `researcher` agent) | No first-class Pi web tools |
 
 ## Subagent Modes
 
-Pi's `subagent` tool supports three dispatch modes:
+Pi's `subagent` extension supports three dispatch modes:
 
 ### Single Mode
 ```
@@ -45,3 +46,20 @@ subagent({
   ]
 })
 ```
+
+## Bundled built-in tools (lowercase, from `@mariozechner/pi-coding-agent`)
+
+- read
+- bash
+- edit
+- write
+- grep
+- find
+- ls
+
+Agent frontmatter `tools:` fields and JSON examples must use these names exactly. Anything else fails `scripts/check-claude-primitives.ts`.
+
+## Extension-registered tools (this package)
+
+- subagent (single / parallel / chain dispatch)
+- state (persistent state CRUD)

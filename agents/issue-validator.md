@@ -21,7 +21,7 @@ Examples of validation:
 - "Variable is not defined" → Check if the variable is actually defined (imported, declared in scope, etc.)
 - "Missing null check" → Check if the value can actually be null in this context
 - "Type mismatch" → Check the actual types involved
-- "CLAUDE.md violation" → Check if the rule is scoped to this file and is actually violated
+- "AGENTS.md violation" → Check if the rule is scoped to this file and is actually violated
 - "Security issue" → Verify the vulnerability is exploitable in context
 
 ## Output Format
