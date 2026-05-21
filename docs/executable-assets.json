@@ -1,0 +1,293 @@
+{
+  "scanned_at": "2026-05-21T16:32:24.014Z",
+  "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+  "assets": [
+    {
+      "path": ".opencode/plugins/superpowers.js",
+      "git_mode": "100644",
+      "sha256": "2982658b073344c9b888998040b2af1b835dd9895aea666b445fe2a124547ecd",
+      "trigger": "extension",
+      "status": "pending-review"
+    },
+    {
+      "path": "hooks/run-hook.cmd",
+      "git_mode": "100755",
+      "sha256": "d3d9c6199678dab2858e60509dde5e7414f13c2a2b5e48a38b1d368b6e1d6abb",
+      "trigger": "extension",
+      "status": "pending-review"
+    },
+    {
+      "path": "hooks/session-start",
+      "git_mode": "100755",
+      "sha256": "4dff45d935243af2bfb0af3dea997bf0057b65c0641ae1233b74b069ab9009b4",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "scripts/bump-version.sh",
+      "git_mode": "100755",
+      "sha256": "5d38c45c6b0ec931456aeffcd25dc95de87dab404dedc62cbe427082ddda9b27",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "scripts/sync-to-codex-plugin.sh",
+      "git_mode": "100755",
+      "sha256": "22ff8173ac79fac7ac3777d728143b4bb57d2c09a5469c009ae97da586431b15",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "skills/brainstorming/scripts/helper.js",
+      "git_mode": "100644",
+      "sha256": "e763d82f32b4ebb320be2f0d08449d3e5a0585778edf5c407c1fdab3f39976a5",
+      "trigger": "extension",
+      "status": "pending-review"
+    },
+    {
+      "path": "skills/brainstorming/scripts/server.cjs",
+      "git_mode": "100644",
+      "sha256": "ea81185f581897c67d4b417eeb9bc7a158c50e0932c73047054fe53efc2683ef",
+      "trigger": "extension",
+      "status": "pending-review"
+    },
+    {
+      "path": "skills/brainstorming/scripts/start-server.sh",
+      "git_mode": "100755",
+      "sha256": "3442a54b5ee5511637d27bf696e092b72f94c2324f40b5ba4410da4dd0c23bc8",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "skills/brainstorming/scripts/stop-server.sh",
+      "git_mode": "100755",
+      "sha256": "f65b7634a27343eab2086bdb6c59ba78695685f471b5a577b08a8817f7c50600",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "skills/systematic-debugging/find-polluter.sh",
+      "git_mode": "100755",
+      "sha256": "6462747eae9b175ac145b78bcfaeab755654a75e32637f08eb633f065a9e1d7c",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "skills/writing-skills/render-graphs.js",
+      "git_mode": "100755",
+      "sha256": "ccda971a87bb185f8febf81c56b556a20d026fa980c17b35fa3e8824fbb37852",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/brainstorm-server/server.test.js",
+      "git_mode": "100644",
+      "sha256": "1b28637cde3d0b96ce0d40b98e07286698cb02322abc2498ab03a60c7aa1b868",
+      "trigger": "extension",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/brainstorm-server/windows-lifecycle.test.sh",
+      "git_mode": "100755",
+      "sha256": "f3420f1c4e467b3828a0d34a6edfeb4c4cf7a334d26aa701031103d19811a23f",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/brainstorm-server/ws-protocol.test.js",
+      "git_mode": "100644",
+      "sha256": "f7a3b003d92d7f309b783f131f72f3cf9a02c4baec943a6b8782c241dd346225",
+      "trigger": "extension",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/claude-code/analyze-token-usage.py",
+      "git_mode": "100755",
+      "sha256": "b3b124b975086e66540dca1328d7b6b75416450b0c93fc246f0d7d148fc2394c",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/claude-code/run-skill-tests.sh",
+      "git_mode": "100755",
+      "sha256": "73c6f6bc4c8d02bea0c516bf434cdae1fc127afa9c0ea266d0a886cec847bcf6",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/claude-code/test-document-review-system.sh",
+      "git_mode": "100755",
+      "sha256": "45a889ace4c43bf85c9dd7020fa19194f8f13e597e33d613ec80d6b64c31f59a",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/claude-code/test-helpers.sh",
+      "git_mode": "100755",
+      "sha256": "6004516b71a78f46ab2fd48c94e458354f4bdc452fe7ee5032efb6d3bcb0c8c1",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/claude-code/test-requesting-code-review.sh",
+      "git_mode": "100755",
+      "sha256": "579dfb93a5c7c29e46e2743573d116e6fbc9e13c679516b16d2e8b1789b9ee16",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/claude-code/test-subagent-driven-development-integration.sh",
+      "git_mode": "100755",
+      "sha256": "a66b2bac72229877afa14b047f9f209e227b808da5870a11513a0013c1a2ace1",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/claude-code/test-subagent-driven-development.sh",
+      "git_mode": "100755",
+      "sha256": "c851f93aa323568fcbdd0ef49dabb249569864eb9de6eade31df023b67ba84b3",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/claude-code/test-worktree-native-preference.sh",
+      "git_mode": "100755",
+      "sha256": "db34c2e6fd4dd40581acd94b2434513ff53f24badec914c27aed08273991e556",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/codex-plugin-sync/test-sync-to-codex-plugin.sh",
+      "git_mode": "100755",
+      "sha256": "64e5ee351f9135565e1233b0480624aed230ce4af3db27a79a8a083c7ece9ed5",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/explicit-skill-requests/run-all.sh",
+      "git_mode": "100755",
+      "sha256": "b657ef562b6ce3d02b3422eb5ab8571be5545525249088034ab36c27343b95cc",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/explicit-skill-requests/run-claude-describes-sdd.sh",
+      "git_mode": "100755",
+      "sha256": "491d7cafeb26f66f754db797749f028b34d442f1931b47c571fefda7e7ca4b2e",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/explicit-skill-requests/run-extended-multiturn-test.sh",
+      "git_mode": "100755",
+      "sha256": "1004578e3ef68d6fda8646c9257d27dd4ca30c4c1bdc986a50fbcb929ea0934d",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/explicit-skill-requests/run-haiku-test.sh",
+      "git_mode": "100755",
+      "sha256": "27b92722271fd25dfcad9b04e8c45b81e2a51a51005c3bcf13dd9d5a70567d01",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/explicit-skill-requests/run-multiturn-test.sh",
+      "git_mode": "100755",
+      "sha256": "f3af99128eaad6075a0d00a7771bb70328094801f4c7a1687277df636a82b5db",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/explicit-skill-requests/run-test.sh",
+      "git_mode": "100755",
+      "sha256": "b8d3939f06851e4c4ee437ca210f52a7ce88ab7d4a50538fc7eed7df5b322ded",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/opencode/run-tests.sh",
+      "git_mode": "100755",
+      "sha256": "d2af80421663d1a4649e401b10fd8c111a1ae0b8dec4a50cb8adc2b59b726c46",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/opencode/setup.sh",
+      "git_mode": "100755",
+      "sha256": "0e8600fa5e56d7613f41d19732601397d2c18087a71da2801cc53443756a6348",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/opencode/test-bootstrap-caching.mjs",
+      "git_mode": "100644",
+      "sha256": "3d4ee42c5b1265f1164a3a80aa04cf67af17a41fb3e539584ffa8720be585f9e",
+      "trigger": "extension",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/opencode/test-bootstrap-caching.sh",
+      "git_mode": "100755",
+      "sha256": "b13d826fdae77feaf922f4009f544d0ad51ce722258dee997b252f76af70330a",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/opencode/test-plugin-loading.sh",
+      "git_mode": "100755",
+      "sha256": "41389f92e160766cfb27bfd15849e3ef546427444f88d241506915044209bed0",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/opencode/test-priority.sh",
+      "git_mode": "100755",
+      "sha256": "123a82b72f22a5a0d1be2c6cfb898bf4d8d772ee4c7ba2f4540562a1b62a0902",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/opencode/test-tools.sh",
+      "git_mode": "100755",
+      "sha256": "ae8bfae51fd2d25b9659177ec257c0551bc521d7f9e7c60c34110497b501e182",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/skill-triggering/run-all.sh",
+      "git_mode": "100755",
+      "sha256": "3879d181c2c969d5ab1bce68511eb76def5fc2d5b060de459b08c4b96f5fb3ec",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/skill-triggering/run-test.sh",
+      "git_mode": "100755",
+      "sha256": "dac7b84e757c2f8f9ec1639c8c0fd358cb67bbe254390da732fa10fb78b0de78",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/subagent-driven-dev/go-fractals/scaffold.sh",
+      "git_mode": "100755",
+      "sha256": "70e612515bf48364745151f99718bdd2f1dfb496d343bd077cedec102fb2a458",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/subagent-driven-dev/run-test.sh",
+      "git_mode": "100755",
+      "sha256": "cb1d3a1975c18668855b0cd530e7b1308be6f1ad2a46591f049339f3b83fbb8a",
+      "trigger": "shebang",
+      "status": "pending-review"
+    },
+    {
+      "path": "tests/subagent-driven-dev/svelte-todo/scaffold.sh",
+      "git_mode": "100755",
+      "sha256": "8049cf13cea0ca24176d6967caaaa9cd068f89ead35ebe1b862c6bc811aefb8f",
+      "trigger": "shebang",
+      "status": "pending-review"
+    }
+  ]
+}

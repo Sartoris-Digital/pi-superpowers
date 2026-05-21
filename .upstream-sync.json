@@ -1,0 +1,1085 @@
+{
+  "schema_version": 1,
+  "upstream": "obra/superpowers",
+  "ported_version": "5.0.0",
+  "ported_sha": "133a0a80c65c9f71206e31a08511fab1869354f2",
+  "head_version": "5.1.0",
+  "head_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+  "tag_objects": {
+    "v5.0.0": "65106780fef13d3c52d24e3be6ef34c879119671",
+    "v5.1.0": "ecbd610fce16d5faabcea997f17031129589b572"
+  },
+  "tree_hashes": {
+    "133a0a80c65c9f71206e31a08511fab1869354f2": "aec127d14d211a8d17930abda3ed07a2182da68c0858c36a40be824ec5701eea",
+    "f2cbfbefebbfef77321e4c9abc9e949826bea9d7": "39a2d93c89debfdafda0d668c680e97796c55a12bc1af79c795290940c5d933a"
+  },
+  "signatures_verified": {
+    "v5.0.0": {
+      "signed": false,
+      "checked_at": "2026-05-21"
+    },
+    "v5.1.0": {
+      "signed": false,
+      "checked_at": "2026-05-21"
+    }
+  },
+  "trusted_assets": {
+    ".opencode/plugins/superpowers.js": {
+      "sha256": "2982658b073344c9b888998040b2af1b835dd9895aea666b445fe2a124547ecd",
+      "git_mode": "100644",
+      "trigger": "extension",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "hooks/run-hook.cmd": {
+      "sha256": "d3d9c6199678dab2858e60509dde5e7414f13c2a2b5e48a38b1d368b6e1d6abb",
+      "git_mode": "100755",
+      "trigger": "extension",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "hooks/session-start": {
+      "sha256": "4dff45d935243af2bfb0af3dea997bf0057b65c0641ae1233b74b069ab9009b4",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "scripts/bump-version.sh": {
+      "sha256": "5d38c45c6b0ec931456aeffcd25dc95de87dab404dedc62cbe427082ddda9b27",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "scripts/sync-to-codex-plugin.sh": {
+      "sha256": "22ff8173ac79fac7ac3777d728143b4bb57d2c09a5469c009ae97da586431b15",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "skills/brainstorming/scripts/helper.js": {
+      "sha256": "e763d82f32b4ebb320be2f0d08449d3e5a0585778edf5c407c1fdab3f39976a5",
+      "git_mode": "100644",
+      "trigger": "extension",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "skills/brainstorming/scripts/server.cjs": {
+      "sha256": "ea81185f581897c67d4b417eeb9bc7a158c50e0932c73047054fe53efc2683ef",
+      "git_mode": "100644",
+      "trigger": "extension",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "skills/brainstorming/scripts/start-server.sh": {
+      "sha256": "3442a54b5ee5511637d27bf696e092b72f94c2324f40b5ba4410da4dd0c23bc8",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "skills/brainstorming/scripts/stop-server.sh": {
+      "sha256": "f65b7634a27343eab2086bdb6c59ba78695685f471b5a577b08a8817f7c50600",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "skills/systematic-debugging/find-polluter.sh": {
+      "sha256": "6462747eae9b175ac145b78bcfaeab755654a75e32637f08eb633f065a9e1d7c",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "skills/writing-skills/render-graphs.js": {
+      "sha256": "ccda971a87bb185f8febf81c56b556a20d026fa980c17b35fa3e8824fbb37852",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/brainstorm-server/server.test.js": {
+      "sha256": "1b28637cde3d0b96ce0d40b98e07286698cb02322abc2498ab03a60c7aa1b868",
+      "git_mode": "100644",
+      "trigger": "extension",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/brainstorm-server/windows-lifecycle.test.sh": {
+      "sha256": "f3420f1c4e467b3828a0d34a6edfeb4c4cf7a334d26aa701031103d19811a23f",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/brainstorm-server/ws-protocol.test.js": {
+      "sha256": "f7a3b003d92d7f309b783f131f72f3cf9a02c4baec943a6b8782c241dd346225",
+      "git_mode": "100644",
+      "trigger": "extension",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/claude-code/analyze-token-usage.py": {
+      "sha256": "b3b124b975086e66540dca1328d7b6b75416450b0c93fc246f0d7d148fc2394c",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/claude-code/run-skill-tests.sh": {
+      "sha256": "73c6f6bc4c8d02bea0c516bf434cdae1fc127afa9c0ea266d0a886cec847bcf6",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/claude-code/test-document-review-system.sh": {
+      "sha256": "45a889ace4c43bf85c9dd7020fa19194f8f13e597e33d613ec80d6b64c31f59a",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/claude-code/test-helpers.sh": {
+      "sha256": "6004516b71a78f46ab2fd48c94e458354f4bdc452fe7ee5032efb6d3bcb0c8c1",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/claude-code/test-requesting-code-review.sh": {
+      "sha256": "579dfb93a5c7c29e46e2743573d116e6fbc9e13c679516b16d2e8b1789b9ee16",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/claude-code/test-subagent-driven-development-integration.sh": {
+      "sha256": "a66b2bac72229877afa14b047f9f209e227b808da5870a11513a0013c1a2ace1",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/claude-code/test-subagent-driven-development.sh": {
+      "sha256": "c851f93aa323568fcbdd0ef49dabb249569864eb9de6eade31df023b67ba84b3",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/claude-code/test-worktree-native-preference.sh": {
+      "sha256": "db34c2e6fd4dd40581acd94b2434513ff53f24badec914c27aed08273991e556",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/codex-plugin-sync/test-sync-to-codex-plugin.sh": {
+      "sha256": "64e5ee351f9135565e1233b0480624aed230ce4af3db27a79a8a083c7ece9ed5",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/explicit-skill-requests/run-all.sh": {
+      "sha256": "b657ef562b6ce3d02b3422eb5ab8571be5545525249088034ab36c27343b95cc",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/explicit-skill-requests/run-claude-describes-sdd.sh": {
+      "sha256": "491d7cafeb26f66f754db797749f028b34d442f1931b47c571fefda7e7ca4b2e",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/explicit-skill-requests/run-extended-multiturn-test.sh": {
+      "sha256": "1004578e3ef68d6fda8646c9257d27dd4ca30c4c1bdc986a50fbcb929ea0934d",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/explicit-skill-requests/run-haiku-test.sh": {
+      "sha256": "27b92722271fd25dfcad9b04e8c45b81e2a51a51005c3bcf13dd9d5a70567d01",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/explicit-skill-requests/run-multiturn-test.sh": {
+      "sha256": "f3af99128eaad6075a0d00a7771bb70328094801f4c7a1687277df636a82b5db",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/explicit-skill-requests/run-test.sh": {
+      "sha256": "b8d3939f06851e4c4ee437ca210f52a7ce88ab7d4a50538fc7eed7df5b322ded",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/opencode/run-tests.sh": {
+      "sha256": "d2af80421663d1a4649e401b10fd8c111a1ae0b8dec4a50cb8adc2b59b726c46",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/opencode/setup.sh": {
+      "sha256": "0e8600fa5e56d7613f41d19732601397d2c18087a71da2801cc53443756a6348",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/opencode/test-bootstrap-caching.mjs": {
+      "sha256": "3d4ee42c5b1265f1164a3a80aa04cf67af17a41fb3e539584ffa8720be585f9e",
+      "git_mode": "100644",
+      "trigger": "extension",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/opencode/test-bootstrap-caching.sh": {
+      "sha256": "b13d826fdae77feaf922f4009f544d0ad51ce722258dee997b252f76af70330a",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/opencode/test-plugin-loading.sh": {
+      "sha256": "41389f92e160766cfb27bfd15849e3ef546427444f88d241506915044209bed0",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/opencode/test-priority.sh": {
+      "sha256": "123a82b72f22a5a0d1be2c6cfb898bf4d8d772ee4c7ba2f4540562a1b62a0902",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/opencode/test-tools.sh": {
+      "sha256": "ae8bfae51fd2d25b9659177ec257c0551bc521d7f9e7c60c34110497b501e182",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/skill-triggering/run-all.sh": {
+      "sha256": "3879d181c2c969d5ab1bce68511eb76def5fc2d5b060de459b08c4b96f5fb3ec",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/skill-triggering/run-test.sh": {
+      "sha256": "dac7b84e757c2f8f9ec1639c8c0fd358cb67bbe254390da732fa10fb78b0de78",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/subagent-driven-dev/go-fractals/scaffold.sh": {
+      "sha256": "70e612515bf48364745151f99718bdd2f1dfb496d343bd077cedec102fb2a458",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/subagent-driven-dev/run-test.sh": {
+      "sha256": "cb1d3a1975c18668855b0cd530e7b1308be6f1ad2a46591f049339f3b83fbb8a",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    },
+    "tests/subagent-driven-dev/svelte-todo/scaffold.sh": {
+      "sha256": "8049cf13cea0ca24176d6967caaaa9cd068f89ead35ebe1b862c6bc811aefb8f",
+      "git_mode": "100755",
+      "trigger": "shebang",
+      "status": "pending-review",
+      "upstream_sha": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7",
+      "scanned_at": "2026-05-21T16:32:24.014Z",
+      "reviewer": null,
+      "reviewed_at": null
+    }
+  },
+  "skills": {
+    "agents:analyst": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/analyst.md": "pi-only"
+      }
+    },
+    "agents:architect": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/architect.md": "pi-only"
+      }
+    },
+    "agents:bug-hunter": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/bug-hunter.md": "pi-only"
+      }
+    },
+    "agents:code-reviewer": {
+      "scope": "agents",
+      "dominant_class": "upstream-removed",
+      "file_classes": {
+        "agents/code-reviewer.md": "upstream-removed"
+      }
+    },
+    "agents:code-simplifier": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/code-simplifier.md": "pi-only"
+      }
+    },
+    "agents:critic": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/critic.md": "pi-only"
+      }
+    },
+    "agents:debugger": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/debugger.md": "pi-only"
+      }
+    },
+    "agents:designer": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/designer.md": "pi-only"
+      }
+    },
+    "agents:document-specialist": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/document-specialist.md": "pi-only"
+      }
+    },
+    "agents:executor": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/executor.md": "pi-only"
+      }
+    },
+    "agents:explore": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/explore.md": "pi-only"
+      }
+    },
+    "agents:git-master": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/git-master.md": "pi-only"
+      }
+    },
+    "agents:issue-validator": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/issue-validator.md": "pi-only"
+      }
+    },
+    "agents:planner": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/planner.md": "pi-only"
+      }
+    },
+    "agents:qa-tester": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/qa-tester.md": "pi-only"
+      }
+    },
+    "agents:researcher": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/researcher.md": "pi-only"
+      }
+    },
+    "agents:scientist": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/scientist.md": "pi-only"
+      }
+    },
+    "agents:scout": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/scout.md": "pi-only"
+      }
+    },
+    "agents:security-reviewer": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/security-reviewer.md": "pi-only"
+      }
+    },
+    "agents:test-engineer": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/test-engineer.md": "pi-only"
+      }
+    },
+    "agents:tracer": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/tracer.md": "pi-only"
+      }
+    },
+    "agents:verifier": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/verifier.md": "pi-only"
+      }
+    },
+    "agents:vision": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/vision.md": "pi-only"
+      }
+    },
+    "agents:worker": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/worker.md": "pi-only"
+      }
+    },
+    "agents:writer": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/writer.md": "pi-only"
+      }
+    },
+    "prompts:ai-slop-cleaner": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/ai-slop-cleaner.md": "pi-only"
+      }
+    },
+    "prompts:autopilot": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/autopilot.md": "pi-only"
+      }
+    },
+    "prompts:brainstorm": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/brainstorm.md": "pi-only"
+      }
+    },
+    "prompts:cancel": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/cancel.md": "pi-only"
+      }
+    },
+    "prompts:code-review": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/code-review.md": "pi-only"
+      }
+    },
+    "prompts:deep-interview": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/deep-interview.md": "pi-only"
+      }
+    },
+    "prompts:deepinit": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/deepinit.md": "pi-only"
+      }
+    },
+    "prompts:deepsearch": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/deepsearch.md": "pi-only"
+      }
+    },
+    "prompts:ecomode": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/ecomode.md": "pi-only"
+      }
+    },
+    "prompts:execute-plan": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/execute-plan.md": "pi-only"
+      }
+    },
+    "prompts:external-context": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/external-context.md": "pi-only"
+      }
+    },
+    "prompts:learner": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/learner.md": "pi-only"
+      }
+    },
+    "prompts:plan": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/plan.md": "pi-only"
+      }
+    },
+    "prompts:ralph": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/ralph.md": "pi-only"
+      }
+    },
+    "prompts:ralplan": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/ralplan.md": "pi-only"
+      }
+    },
+    "prompts:security-review": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/security-review.md": "pi-only"
+      }
+    },
+    "prompts:simplify": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/simplify.md": "pi-only"
+      }
+    },
+    "prompts:trace": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/trace.md": "pi-only"
+      }
+    },
+    "prompts:troubleshoot": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/troubleshoot.md": "pi-only"
+      }
+    },
+    "prompts:ultraqa": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/ultraqa.md": "pi-only"
+      }
+    },
+    "prompts:ultrawork": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/ultrawork.md": "pi-only"
+      }
+    },
+    "prompts:write-plan": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/write-plan.md": "pi-only"
+      }
+    },
+    "skills:ai-slop-cleaner": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/ai-slop-cleaner/SKILL.md": "pi-only"
+      }
+    },
+    "skills:autopilot": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/autopilot/SKILL.md": "pi-only"
+      }
+    },
+    "skills:brainstorming": {
+      "scope": "skills",
+      "dominant_class": "tracked-both-changed",
+      "file_classes": {
+        "skills/brainstorming/SKILL.md": "tracked-both-changed",
+        "skills/brainstorming/scripts/frame-template.html": "upstream-only-new",
+        "skills/brainstorming/scripts/helper.js": "upstream-only-new",
+        "skills/brainstorming/scripts/server.cjs": "upstream-only-new",
+        "skills/brainstorming/scripts/start-server.sh": "upstream-only-new",
+        "skills/brainstorming/scripts/stop-server.sh": "upstream-only-new",
+        "skills/brainstorming/spec-document-reviewer-prompt.md": "tracked-both-changed",
+        "skills/brainstorming/visual-companion.md": "missing-supporting-file"
+      }
+    },
+    "skills:cancel": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/cancel/SKILL.md": "pi-only"
+      }
+    },
+    "skills:code-review": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/code-review/SKILL.md": "pi-only",
+        "skills/code-review/false-positives.md": "pi-only",
+        "skills/code-review/issue-validator-prompt.md": "pi-only",
+        "skills/code-review/model-config.md": "pi-only"
+      }
+    },
+    "skills:deep-interview": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/deep-interview/SKILL.md": "pi-only"
+      }
+    },
+    "skills:deepinit": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/deepinit/SKILL.md": "pi-only"
+      }
+    },
+    "skills:deepsearch": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/deepsearch/SKILL.md": "pi-only"
+      }
+    },
+    "skills:dispatching-parallel-agents": {
+      "scope": "skills",
+      "dominant_class": "tracked-both-changed",
+      "file_classes": {
+        "skills/dispatching-parallel-agents/SKILL.md": "tracked-both-changed"
+      }
+    },
+    "skills:ecomode": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/ecomode/SKILL.md": "pi-only"
+      }
+    },
+    "skills:executing-plans": {
+      "scope": "skills",
+      "dominant_class": "tracked-both-changed",
+      "file_classes": {
+        "skills/executing-plans/SKILL.md": "tracked-both-changed"
+      }
+    },
+    "skills:external-context": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/external-context/SKILL.md": "pi-only"
+      }
+    },
+    "skills:finishing-a-development-branch": {
+      "scope": "skills",
+      "dominant_class": "tracked-both-changed",
+      "file_classes": {
+        "skills/finishing-a-development-branch/SKILL.md": "tracked-both-changed"
+      }
+    },
+    "skills:learner": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/learner/SKILL.md": "pi-only"
+      }
+    },
+    "skills:plan": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/plan/SKILL.md": "pi-only"
+      }
+    },
+    "skills:ralph": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/ralph/SKILL.md": "pi-only"
+      }
+    },
+    "skills:ralplan": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/ralplan/SKILL.md": "pi-only"
+      }
+    },
+    "skills:receiving-code-review": {
+      "scope": "skills",
+      "dominant_class": "tracked-with-local-edits",
+      "file_classes": {
+        "skills/receiving-code-review/SKILL.md": "tracked-with-local-edits"
+      }
+    },
+    "skills:requesting-code-review": {
+      "scope": "skills",
+      "dominant_class": "tracked-both-changed",
+      "file_classes": {
+        "skills/requesting-code-review/SKILL.md": "tracked-both-changed",
+        "skills/requesting-code-review/code-reviewer.md": "tracked-upstream-updated"
+      }
+    },
+    "skills:security-review": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/security-review/SKILL.md": "pi-only",
+        "skills/security-review/exclusions.md": "pi-only",
+        "skills/security-review/security-prompt.md": "pi-only"
+      }
+    },
+    "skills:simplify": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/simplify/SKILL.md": "pi-only"
+      }
+    },
+    "skills:subagent-driven-development": {
+      "scope": "skills",
+      "dominant_class": "tracked-both-changed",
+      "file_classes": {
+        "skills/subagent-driven-development/SKILL.md": "tracked-both-changed",
+        "skills/subagent-driven-development/code-quality-reviewer-prompt.md": "tracked-upstream-updated",
+        "skills/subagent-driven-development/implementer-prompt.md": "tracked-clean",
+        "skills/subagent-driven-development/spec-reviewer-prompt.md": "tracked-clean"
+      }
+    },
+    "skills:systematic-debugging": {
+      "scope": "skills",
+      "dominant_class": "missing-supporting-file",
+      "file_classes": {
+        "skills/systematic-debugging/CREATION-LOG.md": "missing-supporting-file",
+        "skills/systematic-debugging/SKILL.md": "tracked-clean",
+        "skills/systematic-debugging/condition-based-waiting-example.ts": "tracked-clean",
+        "skills/systematic-debugging/condition-based-waiting.md": "tracked-clean",
+        "skills/systematic-debugging/defense-in-depth.md": "tracked-clean",
+        "skills/systematic-debugging/find-polluter.sh": "tracked-clean",
+        "skills/systematic-debugging/root-cause-tracing.md": "tracked-upstream-updated",
+        "skills/systematic-debugging/test-academic.md": "missing-supporting-file",
+        "skills/systematic-debugging/test-pressure-1.md": "missing-supporting-file",
+        "skills/systematic-debugging/test-pressure-2.md": "missing-supporting-file",
+        "skills/systematic-debugging/test-pressure-3.md": "missing-supporting-file"
+      }
+    },
+    "skills:test-driven-development": {
+      "scope": "skills",
+      "dominant_class": "tracked-clean",
+      "file_classes": {
+        "skills/test-driven-development/SKILL.md": "tracked-clean",
+        "skills/test-driven-development/testing-anti-patterns.md": "tracked-clean"
+      }
+    },
+    "skills:trace": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/trace/SKILL.md": "pi-only"
+      }
+    },
+    "skills:troubleshooting": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/troubleshooting/SKILL.md": "pi-only"
+      }
+    },
+    "skills:ultraqa": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/ultraqa/SKILL.md": "pi-only"
+      }
+    },
+    "skills:ultrawork": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/ultrawork/SKILL.md": "pi-only"
+      }
+    },
+    "skills:using-git-worktrees": {
+      "scope": "skills",
+      "dominant_class": "tracked-both-changed",
+      "file_classes": {
+        "skills/using-git-worktrees/SKILL.md": "tracked-both-changed"
+      }
+    },
+    "skills:using-superpowers": {
+      "scope": "skills",
+      "dominant_class": "tracked-both-changed",
+      "file_classes": {
+        "skills/using-superpowers/SKILL.md": "tracked-both-changed",
+        "skills/using-superpowers/references/codex-tools.md": "missing-supporting-file",
+        "skills/using-superpowers/references/copilot-tools.md": "upstream-only-new",
+        "skills/using-superpowers/references/gemini-tools.md": "upstream-only-new",
+        "skills/using-superpowers/references/pi-tools.md": "pi-only"
+      }
+    },
+    "skills:verification-before-completion": {
+      "scope": "skills",
+      "dominant_class": "tracked-with-local-edits",
+      "file_classes": {
+        "skills/verification-before-completion/SKILL.md": "tracked-with-local-edits"
+      }
+    },
+    "skills:writing-plans": {
+      "scope": "skills",
+      "dominant_class": "tracked-both-changed",
+      "file_classes": {
+        "skills/writing-plans/SKILL.md": "tracked-both-changed",
+        "skills/writing-plans/plan-document-reviewer-prompt.md": "tracked-both-changed"
+      }
+    },
+    "skills:writing-skills": {
+      "scope": "skills",
+      "dominant_class": "tracked-both-changed",
+      "file_classes": {
+        "skills/writing-skills/SKILL.md": "tracked-both-changed",
+        "skills/writing-skills/anthropic-best-practices.md": "tracked-upstream-updated",
+        "skills/writing-skills/examples/CLAUDE_MD_TESTING.md": "missing-supporting-file",
+        "skills/writing-skills/graphviz-conventions.dot": "tracked-clean",
+        "skills/writing-skills/persuasion-principles.md": "tracked-clean",
+        "skills/writing-skills/render-graphs.js": "missing-supporting-file",
+        "skills/writing-skills/testing-skills-with-subagents.md": "tracked-with-local-edits"
+      }
+    }
+  },
+  "missing_supporting_file_decisions": {
+    "skills/brainstorming/visual-companion.md": { "decision": "do-not-port", "reason": "visual companion unavailable in Pi", "decided_at": "2026-05-21" },
+    "skills/systematic-debugging/CREATION-LOG.md": { "decision": "do-not-port", "reason": "author reference example, not load-bearing for skill operation", "decided_at": "2026-05-21" },
+    "skills/systematic-debugging/test-academic.md": { "decision": "do-not-port", "reason": "upstream pressure-test fixture, not skill content", "decided_at": "2026-05-21" },
+    "skills/systematic-debugging/test-pressure-1.md": { "decision": "do-not-port", "reason": "upstream pressure-test fixture", "decided_at": "2026-05-21" },
+    "skills/systematic-debugging/test-pressure-2.md": { "decision": "do-not-port", "reason": "upstream pressure-test fixture", "decided_at": "2026-05-21" },
+    "skills/systematic-debugging/test-pressure-3.md": { "decision": "do-not-port", "reason": "upstream pressure-test fixture", "decided_at": "2026-05-21" },
+    "skills/using-superpowers/references/codex-tools.md": { "decision": "do-not-port", "reason": "no Codex harness adaptation in Pi", "decided_at": "2026-05-21" },
+    "skills/writing-skills/examples/CLAUDE_MD_TESTING.md": { "decision": "do-not-port", "reason": "Pi reads AGENTS.md, not CLAUDE.md; equivalent campaign would be separate", "decided_at": "2026-05-21" },
+    "skills/writing-skills/render-graphs.js": { "decision": "do-not-port", "reason": "executable Node helper, not load-bearing; fetch from upstream if needed", "decided_at": "2026-05-21" }
+  },
+  "upstream_only_new_decisions": {
+    "skills/brainstorming/scripts/frame-template.html": { "decision": "skip", "reason": "brainstorm-server component (visual companion not in Pi)", "decided_at": "2026-05-21" },
+    "skills/brainstorming/scripts/helper.js": { "decision": "skip", "reason": "brainstorm-server component", "decided_at": "2026-05-21" },
+    "skills/brainstorming/scripts/server.cjs": { "decision": "skip", "reason": "brainstorm-server component", "decided_at": "2026-05-21" },
+    "skills/brainstorming/scripts/start-server.sh": { "decision": "skip", "reason": "brainstorm-server component", "decided_at": "2026-05-21" },
+    "skills/brainstorming/scripts/stop-server.sh": { "decision": "skip", "reason": "brainstorm-server component", "decided_at": "2026-05-21" },
+    "skills/using-superpowers/references/copilot-tools.md": { "decision": "skip", "reason": "no Copilot harness adaptation in Pi", "decided_at": "2026-05-21" },
+    "skills/using-superpowers/references/gemini-tools.md": { "decision": "skip", "reason": "no Gemini harness adaptation in Pi", "decided_at": "2026-05-21" }
+  },
+  "diverged_decisions": {
+    "code-reviewer-agent": {
+      "upstream_change": "Removed agents/code-reviewer.md; merged persona into skills/requesting-code-review/code-reviewer.md (upstream v5.1.0 PR #1299)",
+      "pi_decision": "Keep agents/code-reviewer.md as a first-class named agent (pi has 25 named agents, subagent extension dispatches by name). Regenerate the agent body from skills/requesting-code-review/code-reviewer.md via scripts/sync-agent-from-skill.sh. CI hash check fails on drift.",
+      "reasoning": "Pi's agent loader reads markdown bodies literally - relative-path includes won't expand. Same-source generation maintains a single canonical persona."
+    },
+    "legacy-slash-commands": {
+      "upstream_change": "Removed /brainstorm, /execute-plan, /write-plan slash commands (upstream v5.1.0 PR #1188)",
+      "pi_decision": "Keep prompts/brainstorm.md, prompts/execute-plan.md, prompts/write-plan.md as Pi-native entry points",
+      "reasoning": "Pi has no equivalent of Claude's Skill tool name-resolution. These prompts are how Pi users trigger the corresponding skills."
+    },
+    "harness-specific-manifests": {
+      "upstream_change": "Ships .cursor-plugin/, .codex-plugin/, .opencode/, gemini-extension.json, hooks/hooks-cursor.json, run-hook.cmd, sync-to-codex-plugin script",
+      "pi_decision": "Not ported - intentionally skipped",
+      "reasoning": "Pi has one harness (Pi). Upstream harness-specific plugin manifests do not apply."
+    },
+    "brainstorm-server": {
+      "upstream_change": "Ships skills/brainstorming/scripts/server.cjs and visual companion local HTTP server (v5.0.2+v5.0.6 changes)",
+      "pi_decision": "Not ported - intentionally skipped",
+      "reasoning": "Visual companion is not available in Pi (existing Pi platform note in brainstorming/SKILL.md). Brainstorming on Pi is text-only."
+    }
+  },
+  "notes": [
+    "Provenance lives in this sidecar - NO HTML comments in skill prose (PLAN step 1).",
+    "All writes go through scripts/sync-helper.ts: flock + schema validation + atomic .tmp+fsync+rename (PLAN step 1a).",
+    "Same-commit transaction model: every per-skill port lands skill changes AND this sidecar's matching mutation in one git commit (PLAN step 1a)."
+  ]
+}

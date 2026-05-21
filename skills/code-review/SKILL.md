@@ -60,7 +60,7 @@ Dispatch `scout` agent (fast tier) to find project configuration files:
 subagent({
   agent: "scout",
   tier: "fast",
-  task: "Find all project configuration files that contain coding rules or standards. Look for:\n- CLAUDE.md files (root and in directories containing modified files)\n- AGENTS.md files\n- .pi/ config directories\n- .editorconfig, .eslintrc, tsconfig.json (if they contain custom rules)\n\nFor each file found, return its path and a 1-line summary of what rules it contains.\n\nReturn as JSON: [{ path: '...', summary: '...' }]"
+  task: "Find all project configuration files that contain coding rules or standards. Look for:\n- AGENTS.md files (root and in directories containing modified files)\n- .pi/ config directories\n- .editorconfig, .eslintrc, tsconfig.json (if they contain custom rules)\n\nFor each file found, return its path and a 1-line summary of what rules it contains.\n\nReturn as JSON: [{ path: '...', summary: '...' }]"
 })
 ```
 
@@ -158,7 +158,7 @@ Output a summary to the terminal:
    Reason: ...
 
 ### Compliance Violations
-1. **`file.ts:100`** — Violates: "exact rule quote" (from CLAUDE.md)
+1. **`file.ts:100`** — Violates: "exact rule quote" (from AGENTS.md)
 
 ### Summary
 [1-2 sentence overall assessment]

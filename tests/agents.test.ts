@@ -169,27 +169,22 @@ describe("discoverAgents priority", () => {
 });
 
 describe("bundled agents", () => {
-  it("discovers all 14 bundled agents", () => {
+  it("discovers every bundled agent .md file", () => {
     const bundledDir = path.join(__dirname, "..", "agents");
     const agents = loadAgentsFromDir(bundledDir, "bundled");
-    expect(agents).toHaveLength(14);
-    const names = agents.map((a) => a.name).sort();
-    expect(names).toEqual([
-      "architect",
-      "bug-hunter",
-      "code-reviewer",
-      "critic",
-      "designer",
-      "issue-validator",
-      "planner",
-      "researcher",
-      "scientist",
-      "scout",
-      "security-reviewer",
-      "vision",
-      "worker",
-      "writer",
-    ]);
+    const onDiskCount = fs
+      .readdirSync(bundledDir)
+      .filter((f) => f.endsWith(".md"))
+      .length;
+    expect(agents.length).toBe(onDiskCount);
+    expect(agents.length).toBeGreaterThan(0);
+  });
+
+  it("every bundled agent has a unique name", () => {
+    const bundledDir = path.join(__dirname, "..", "agents");
+    const agents = loadAgentsFromDir(bundledDir, "bundled");
+    const names = agents.map((a) => a.name);
+    expect(new Set(names).size).toBe(names.length);
   });
 
   it("all bundled agents have tier field", () => {

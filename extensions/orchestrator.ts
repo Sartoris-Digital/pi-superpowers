@@ -4,6 +4,8 @@ import * as fs from "node:fs";
 import * as path from "node:path";
 import { readState } from "./state-manager-utils.js";
 import { loadRouterConfig } from "./model-router-utils.js";
+import { ensureCompatible } from "./_compat.js";
+import { getKillSwitchMode } from "./_killswitch.js";
 
 const KEYWORD_PATTERNS: Array<{ pattern: RegExp; mode: string; message: string }> = [
   { pattern: /\bcancel\b/i, mode: "cancel", message: "Invoke the cancel skill to stop the active mode." },
@@ -20,6 +22,23 @@ const ALLOWED_PATHS = /(\.(pi|claude)|CLAUDE\.md|AGENTS\.md|README\.md|package\.
 export default function (pi: ExtensionAPI) {
   let cwd = ".";
   let config = loadRouterConfig();
+  let isDisabled = false;
+
+  // Phase 6: Peer compatibility check at registration
+  (async () => {
+    const compat = await ensureCompatible("orchestrator");
+    if (!compat.ok) {
+      isDisabled = true;
+      return;
+    }
+
+    // Phase 6: Killswitch check — disable on "safe" or "disabled" modes
+    const killswitchMode = getKillSwitchMode();
+    if (killswitchMode === "safe" || killswitchMode === "disabled") {
+      isDisabled = true;
+      return;
+    }
+  })();
 
   pi.on("session_start", async (_event, ctx) => {
     cwd = ctx.cwd;
@@ -28,6 +47,8 @@ export default function (pi: ExtensionAPI) {
 
   // Keyword detection
   pi.on("input", async (event, _ctx) => {
+    if (isDisabled) return { action: "continue" as const };
+
     try {
       // Strip code blocks to avoid false positives
       const text = event.text.replace(/```[\s\S]*?```/g, "").replace(/<[^>]+>/g, "");
@@ -48,7 +69,7 @@ export default function (pi: ExtensionAPI) {
 
   // Delegation audit
   pi.on("tool_call", async (event, _ctx) => {
-    if (!config.delegation.audit) return;
+    if (isDisabled || !config.delegation.audit) return;
 
     if (isToolCallEventType("write", event) || isToolCallEventType("edit", event)) {
       const filePath = (event.input as Record<string, string>).file_path || (event.input as Record<string, string>).path || "";
@@ -79,6 +100,8 @@ export default function (pi: ExtensionAPI) {
 
   // Mode reminders via system prompt
   pi.on("before_agent_start", async (event, _ctx) => {
+    if (isDisabled) return;
+
     const stateDir = path.join(cwd, ".pi", "state");
 
     for (const mode of ["ralph", "autopilot"]) {

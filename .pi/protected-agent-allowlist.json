@@ -1,0 +1,5 @@
+{
+  "schema_version": 1,
+  "description": "Allowlist of trusted project/user agent overrides for protected agents (code-reviewer, security-reviewer, issue-validator, planner, architect, critic, bug-hunter, analyst). Entries identify a specific content hash that has been reviewed and approved. Overrides not in this allowlist prompt in interactive contexts and fail closed in noninteractive contexts (PLAN step 8b).",
+  "entries": []
+}

@@ -1,6 +1,6 @@
 {
   "name": "@sartoris/pi-superpowers",
-  "version": "2.2.0",
+  "version": "3.0.0-rc.0",
   "description": "Superpowers skills framework for Pi - TDD, debugging, collaboration patterns, and proven development techniques",
   "author": "Nick Collins <nick@sartorisdigital.com>",
   "license": "MIT",
@@ -8,12 +8,57 @@
     "type": "git",
     "url": "https://github.com/sartoris-digital/pi-superpowers"
   },
-  "keywords": ["pi", "skills", "tdd", "debugging", "collaboration", "best-practices", "workflows"],
+  "keywords": [
+    "pi",
+    "skills",
+    "tdd",
+    "debugging",
+    "collaboration",
+    "best-practices",
+    "workflows"
+  ],
   "type": "module",
+  "bin": {
+    "pi-superpowers": "./dist/scripts/cli.js",
+    "superpowers": "./dist/scripts/cli.js"
+  },
+  "files": [
+    "dist/",
+    "skills/",
+    "agents/",
+    "prompts/",
+    "extensions/",
+    "scripts/check-anthropic-refs.sh",
+    "scripts/check-claude-primitives.ts",
+    "scripts/check-executable-assets.ts",
+    "scripts/sync-agent-from-skill.sh",
+    "scripts/merge-into-sync.ts",
+    "scripts/generate-diff-matrix.ts",
+    "docs/PI-TRANSLATION.md",
+    "docs/EVENT-LOG.md",
+    "docs/RUNBOOK.md",
+    "AGENTS.md",
+    "README.md",
+    "LICENSE",
+    "RELEASE-NOTES.md",
+    ".upstream-sync.json",
+    ".allow-brand.json",
+    ".allow-primitives.json"
+  ],
   "pi": {
-    "extensions": ["./extensions/bootstrap.ts", "./extensions/subagent.ts", "./extensions/state-manager.ts", "./extensions/persistence-engine.ts", "./extensions/orchestrator.ts"],
-    "skills": ["./skills"],
-    "prompts": ["./prompts"]
+    "extensions": [
+      "./extensions/bootstrap.ts",
+      "./extensions/subagent.ts",
+      "./extensions/state-manager.ts",
+      "./extensions/persistence-engine.ts",
+      "./extensions/orchestrator.ts"
+    ],
+    "skills": [
+      "./skills"
+    ],
+    "prompts": [
+      "./prompts"
+    ]
   },
   "peerDependencies": {
     "@mariozechner/pi-agent-core": "*",
@@ -24,12 +69,21 @@
   },
   "devDependencies": {
     "@sinclair/typebox": "^0.34.0",
-    "vitest": "^3.0.0",
-    "typescript": "^5.7.0"
+    "tsx": "^4.22.3",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
   },
   "scripts": {
     "test": "vitest run",
     "test:watch": "vitest",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "build": "tsc -p tsconfig.build.json",
+    "build:snapshots": "bash scripts/build-v2-snapshots.sh",
+    "prepublishOnly": "npm run build && npm run build:snapshots",
+    "check-executable-assets": "tsx scripts/check-executable-assets.ts",
+    "diff-matrix": "tsx scripts/generate-diff-matrix.ts",
+    "sync-agent-from-skill": "bash scripts/sync-agent-from-skill.sh",
+    "check-anthropic-refs": "bash scripts/check-anthropic-refs.sh",
+    "check-claude-primitives": "tsx scripts/check-claude-primitives.ts"
   }
 }
