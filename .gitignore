@@ -3,4 +3,10 @@ dist/
 *.tgz
 .DS_Store
 .omc/
-.pi/
+.pi/*
+!.pi/protected-agent-allowlist.json
+.claude/
+.serena/
+.upstream-mirror/
+.worktrees/
+.pi/.superpowers-backup/

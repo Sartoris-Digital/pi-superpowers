@@ -8,12 +8,30 @@
     "type": "git",
     "url": "https://github.com/sartoris-digital/pi-superpowers"
   },
-  "keywords": ["pi", "skills", "tdd", "debugging", "collaboration", "best-practices", "workflows"],
+  "keywords": [
+    "pi",
+    "skills",
+    "tdd",
+    "debugging",
+    "collaboration",
+    "best-practices",
+    "workflows"
+  ],
   "type": "module",
   "pi": {
-    "extensions": ["./extensions/bootstrap.ts", "./extensions/subagent.ts", "./extensions/state-manager.ts", "./extensions/persistence-engine.ts", "./extensions/orchestrator.ts"],
-    "skills": ["./skills"],
-    "prompts": ["./prompts"]
+    "extensions": [
+      "./extensions/bootstrap.ts",
+      "./extensions/subagent.ts",
+      "./extensions/state-manager.ts",
+      "./extensions/persistence-engine.ts",
+      "./extensions/orchestrator.ts"
+    ],
+    "skills": [
+      "./skills"
+    ],
+    "prompts": [
+      "./prompts"
+    ]
   },
   "peerDependencies": {
     "@mariozechner/pi-agent-core": "*",
@@ -24,12 +42,15 @@
   },
   "devDependencies": {
     "@sinclair/typebox": "^0.34.0",
-    "vitest": "^3.0.0",
-    "typescript": "^5.7.0"
+    "tsx": "^4.22.3",
+    "typescript": "^5.7.0",
+    "vitest": "^3.0.0"
   },
   "scripts": {
     "test": "vitest run",
     "test:watch": "vitest",
-    "typecheck": "tsc --noEmit"
+    "typecheck": "tsc --noEmit",
+    "check-executable-assets": "tsx scripts/check-executable-assets.ts",
+    "diff-matrix": "tsx scripts/generate-diff-matrix.ts"
   }
 }

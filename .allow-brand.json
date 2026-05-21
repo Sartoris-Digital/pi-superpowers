@@ -1,0 +1,55 @@
+{
+  "schema_version": 1,
+  "description": "Central brand allowlist for scripts/check-anthropic-refs.sh. Inline <!-- allow-brand: ... --> directives in skill content are NOT supported and will FAIL the check (treated as poisoning per PLAN step 23).",
+  "rules": [
+    {
+      "path_glob": "README.md",
+      "match_regex": "obra/superpowers|Jesse Vincent|Anthropic|Claude Code|Claude (Haiku|Sonnet|Opus)|claude-(haiku|sonnet|opus)-",
+      "reason": "Credits section + tier-table model-ID examples are explicitly allowed",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "package.json",
+      "match_regex": "claude|anthropic",
+      "reason": "Repository metadata and keywords reference upstream provenance",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "RELEASE-NOTES.md",
+      "match_regex": "Anthropic|Claude|claude-",
+      "reason": "Migration notes may reference legacy Claude defaults and the obra/superpowers v5.x lineage",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "AGENTS.md",
+      "match_regex": "Anthropic|Claude",
+      "reason": "Contributor guidelines may reference Claude Code as one supported harness without making it required",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "docs/PI-TRANSLATION.md",
+      "match_regex": "Claude|Anthropic|claude-",
+      "reason": "Translation glossary explicitly names Claude primitives as the source side of the mapping",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": ".upstream-sync.json",
+      "match_regex": "Claude|Anthropic",
+      "reason": "Divergence decisions document Claude-tooling decisions from upstream",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    },
+    {
+      "path_glob": "PLAN.md",
+      "match_regex": "Claude|Anthropic|claude-",
+      "reason": "Planning document - references Claude primitives in design discussion. Will be replaced by RELEASE-NOTES at port completion.",
+      "reviewer": "nick@sartorisdigital.com",
+      "reviewed_at": "2026-05-21"
+    }
+  ]
+}

@@ -1,0 +1,1505 @@
+{
+  "generated_at": "2026-05-21T16:34:06.786Z",
+  "anchors": {
+    "v5_0_0": "133a0a80c65c9f71206e31a08511fab1869354f2",
+    "v5_1_0": "f2cbfbefebbfef77321e4c9abc9e949826bea9d7"
+  },
+  "files": [
+    {
+      "path": "agents/analyst.md",
+      "scope": "agents",
+      "skill": "analyst",
+      "class": "pi-only",
+      "pi_sha256": "c2097f96e9fb50ece9bb211d1c463f0918bcff0c7e3cef42164a6ab668c3d979"
+    },
+    {
+      "path": "agents/architect.md",
+      "scope": "agents",
+      "skill": "architect",
+      "class": "pi-only",
+      "pi_sha256": "3207e4304f22cff921bfe29411b6d9e0235c93e8d5eb8a3f39b5e1e5366171c8"
+    },
+    {
+      "path": "agents/bug-hunter.md",
+      "scope": "agents",
+      "skill": "bug-hunter",
+      "class": "pi-only",
+      "pi_sha256": "b0ff6ad6c045277af3b57bbe56e657aa0d96d30b80e8965dac0fb5ad4ab8f10e"
+    },
+    {
+      "path": "agents/code-reviewer.md",
+      "scope": "agents",
+      "skill": "code-reviewer",
+      "class": "upstream-removed",
+      "pi_sha256": "f2f789fbe396d9a787f18b42b996c3301f1121ac9fe9e84fbee637f28f42f794",
+      "v5_0_0_sha256": "b17be291994b798cf34b74c5d0afcb9da92dd466453557933161cc4e7332029d"
+    },
+    {
+      "path": "agents/code-simplifier.md",
+      "scope": "agents",
+      "skill": "code-simplifier",
+      "class": "pi-only",
+      "pi_sha256": "7a46dfd352cf4ed49015e1a0d142a0936bb0daf6e2537ec4da3a07a7c63d4aa1"
+    },
+    {
+      "path": "agents/critic.md",
+      "scope": "agents",
+      "skill": "critic",
+      "class": "pi-only",
+      "pi_sha256": "7711ebb7a769b96b523b94e25d49cd41ec1a81a179694d3095a094999b5d4274"
+    },
+    {
+      "path": "agents/debugger.md",
+      "scope": "agents",
+      "skill": "debugger",
+      "class": "pi-only",
+      "pi_sha256": "41d66df380258bcf04d3f8413822e4ff8d0e5985ff2f9d595c37162a1184eb0f"
+    },
+    {
+      "path": "agents/designer.md",
+      "scope": "agents",
+      "skill": "designer",
+      "class": "pi-only",
+      "pi_sha256": "4a8cc1ec1b36afa9c0dea689b9454bc453e342423fa4992d131f1ffe205b7b2e"
+    },
+    {
+      "path": "agents/document-specialist.md",
+      "scope": "agents",
+      "skill": "document-specialist",
+      "class": "pi-only",
+      "pi_sha256": "8509d213a7ed45b6ed886762d43576044b0f1c131b4002bd76d1f9b08adc4973"
+    },
+    {
+      "path": "agents/executor.md",
+      "scope": "agents",
+      "skill": "executor",
+      "class": "pi-only",
+      "pi_sha256": "9a8398b8371ee94f8222a48ecfa7cc61dc21aeecb9caf6a35b30707093c889e2"
+    },
+    {
+      "path": "agents/explore.md",
+      "scope": "agents",
+      "skill": "explore",
+      "class": "pi-only",
+      "pi_sha256": "15e286eef4a3964116c2d6545c7830a928db997129e04f8fd6d088ae9d9f7810"
+    },
+    {
+      "path": "agents/git-master.md",
+      "scope": "agents",
+      "skill": "git-master",
+      "class": "pi-only",
+      "pi_sha256": "31c23931a3c0051af9fd6f28ca6e58bc7873d931dfc023ff90fe54157a143c97"
+    },
+    {
+      "path": "agents/issue-validator.md",
+      "scope": "agents",
+      "skill": "issue-validator",
+      "class": "pi-only",
+      "pi_sha256": "1f8f7419908b6745c7bc21db390e91a0c123b5391f8c745a8ccbd9e655e4b5e2"
+    },
+    {
+      "path": "agents/planner.md",
+      "scope": "agents",
+      "skill": "planner",
+      "class": "pi-only",
+      "pi_sha256": "67c941b4bb7e3cce2f0d7ffe8adff388d8a7dcc612ed4c60ae3eade362aa1b56"
+    },
+    {
+      "path": "agents/qa-tester.md",
+      "scope": "agents",
+      "skill": "qa-tester",
+      "class": "pi-only",
+      "pi_sha256": "bd20bc0f554de5daa9808dd6dd5e0b3effe17f2537177dc4f3d91d54c5644971"
+    },
+    {
+      "path": "agents/researcher.md",
+      "scope": "agents",
+      "skill": "researcher",
+      "class": "pi-only",
+      "pi_sha256": "85d3511eb0ede863e442c6b523766440c43ccd05874bcae7d64a726301577c04"
+    },
+    {
+      "path": "agents/scientist.md",
+      "scope": "agents",
+      "skill": "scientist",
+      "class": "pi-only",
+      "pi_sha256": "bdb220f5a1c886743f8732d8c26ccb3e79618c71c26e0dbaa40ab0257acbd8f9"
+    },
+    {
+      "path": "agents/scout.md",
+      "scope": "agents",
+      "skill": "scout",
+      "class": "pi-only",
+      "pi_sha256": "d218d6f159037d2a8ded570b5d97d83a71a6de6511a26f98e8ee656a0f09faf9"
+    },
+    {
+      "path": "agents/security-reviewer.md",
+      "scope": "agents",
+      "skill": "security-reviewer",
+      "class": "pi-only",
+      "pi_sha256": "3d7c7cee8e3bf58c338937ef84afcd9835105b252f80a8a9f6f55c327c83b5ea"
+    },
+    {
+      "path": "agents/test-engineer.md",
+      "scope": "agents",
+      "skill": "test-engineer",
+      "class": "pi-only",
+      "pi_sha256": "4b1ba08867ed45b0b8d4284831b9e252f57b84454e4a3e9b943164f81922a971"
+    },
+    {
+      "path": "agents/tracer.md",
+      "scope": "agents",
+      "skill": "tracer",
+      "class": "pi-only",
+      "pi_sha256": "bb14bbe83d0ddb71eee9e5d01de9801673ed334ff34ae457c3d1c174dfb8614c"
+    },
+    {
+      "path": "agents/verifier.md",
+      "scope": "agents",
+      "skill": "verifier",
+      "class": "pi-only",
+      "pi_sha256": "ef9ba8c0da19e357282ef8f076afc7bafe66af8a0b5633dcd46210066297ab2e"
+    },
+    {
+      "path": "agents/vision.md",
+      "scope": "agents",
+      "skill": "vision",
+      "class": "pi-only",
+      "pi_sha256": "6834dbb47c5f6a36698d1a4a4ca31ffb64112d46ecd6baf1dd5f0653cdd9380e"
+    },
+    {
+      "path": "agents/worker.md",
+      "scope": "agents",
+      "skill": "worker",
+      "class": "pi-only",
+      "pi_sha256": "9eaaf7731e8714d616b91b41ae532b4820378336cd23cf0519d5df29362f87e2"
+    },
+    {
+      "path": "agents/writer.md",
+      "scope": "agents",
+      "skill": "writer",
+      "class": "pi-only",
+      "pi_sha256": "92021dcdfa5db09133058b25b090858fd6cae5b44cdf989db31bd8a8987a892d"
+    },
+    {
+      "path": "prompts/ai-slop-cleaner.md",
+      "scope": "prompts",
+      "skill": "ai-slop-cleaner",
+      "class": "pi-only",
+      "pi_sha256": "b8a8fee20cfbb2c11006e807cba169486868bd6beed48e800075e82f1a0eb016"
+    },
+    {
+      "path": "prompts/autopilot.md",
+      "scope": "prompts",
+      "skill": "autopilot",
+      "class": "pi-only",
+      "pi_sha256": "a25f5a928eb8084c98950aee670ad39ad21c38f12aa39a6078ca7a64db1b8033"
+    },
+    {
+      "path": "prompts/brainstorm.md",
+      "scope": "prompts",
+      "skill": "brainstorm",
+      "class": "pi-only",
+      "pi_sha256": "6ac2502754d85a5321cacfeadb6ad7f1521337ea0ce9a6adac980947065ced16"
+    },
+    {
+      "path": "prompts/cancel.md",
+      "scope": "prompts",
+      "skill": "cancel",
+      "class": "pi-only",
+      "pi_sha256": "528aad3106388998389de27db1d11cb1f401bd9c9b1a7b514e0822df2d5f8820"
+    },
+    {
+      "path": "prompts/code-review.md",
+      "scope": "prompts",
+      "skill": "code-review",
+      "class": "pi-only",
+      "pi_sha256": "b9655d2849160ed7770bd004f4d9812649d4776c620dc23912962f838e426c09"
+    },
+    {
+      "path": "prompts/deep-interview.md",
+      "scope": "prompts",
+      "skill": "deep-interview",
+      "class": "pi-only",
+      "pi_sha256": "299d7bf80c318dc5caed1955eceaefaf439419d314ed100648d089bb24127a51"
+    },
+    {
+      "path": "prompts/deepinit.md",
+      "scope": "prompts",
+      "skill": "deepinit",
+      "class": "pi-only",
+      "pi_sha256": "04079bc0951b1bcc67a10ac9ee420d7854b83c6c59442409f9e82feaaab259da"
+    },
+    {
+      "path": "prompts/deepsearch.md",
+      "scope": "prompts",
+      "skill": "deepsearch",
+      "class": "pi-only",
+      "pi_sha256": "fdc30f15f4a8564d498e29fcba2b7678ad54e1c28b98187a66fea51563b85245"
+    },
+    {
+      "path": "prompts/ecomode.md",
+      "scope": "prompts",
+      "skill": "ecomode",
+      "class": "pi-only",
+      "pi_sha256": "121158d6d0fd08d2b739eb21d8df8db8420e4d7d5aa8d4a772bef278606b7c95"
+    },
+    {
+      "path": "prompts/execute-plan.md",
+      "scope": "prompts",
+      "skill": "execute-plan",
+      "class": "pi-only",
+      "pi_sha256": "e1fdb40b012db45558d93ccad1174454b91fd2a2e2b862792f1534e7b0dff7a1"
+    },
+    {
+      "path": "prompts/external-context.md",
+      "scope": "prompts",
+      "skill": "external-context",
+      "class": "pi-only",
+      "pi_sha256": "93527c355a4d822c999176f875bb02b8479047acafc53ceb5da33e1a2d32d4ea"
+    },
+    {
+      "path": "prompts/learner.md",
+      "scope": "prompts",
+      "skill": "learner",
+      "class": "pi-only",
+      "pi_sha256": "042e3b65d7248be0b51551489fb360bfb4995b784d9702efcd919b8d21604685"
+    },
+    {
+      "path": "prompts/plan.md",
+      "scope": "prompts",
+      "skill": "plan",
+      "class": "pi-only",
+      "pi_sha256": "ed3ee20e28bdd61941229ab0cec0484a7d5fe4987ec0d322e4dda47884b6ce50"
+    },
+    {
+      "path": "prompts/ralph.md",
+      "scope": "prompts",
+      "skill": "ralph",
+      "class": "pi-only",
+      "pi_sha256": "6d854e3248be7f60b1f10c524ad543c180de0c6468fccfedfb069f2015890b95"
+    },
+    {
+      "path": "prompts/ralplan.md",
+      "scope": "prompts",
+      "skill": "ralplan",
+      "class": "pi-only",
+      "pi_sha256": "f4efb9aa1c1e58aa33f8a591ef2814e8a13fcb03ae13a8dab1a76f2534780e74"
+    },
+    {
+      "path": "prompts/security-review.md",
+      "scope": "prompts",
+      "skill": "security-review",
+      "class": "pi-only",
+      "pi_sha256": "80c36dcad6f228e2549786e44a28b06b7b66f5c7e1cc01ab2f619692fac7d265"
+    },
+    {
+      "path": "prompts/simplify.md",
+      "scope": "prompts",
+      "skill": "simplify",
+      "class": "pi-only",
+      "pi_sha256": "ad815183010d4b0cb083b639a0840bacdefcba9cd0466e18549aa14be5065dff"
+    },
+    {
+      "path": "prompts/trace.md",
+      "scope": "prompts",
+      "skill": "trace",
+      "class": "pi-only",
+      "pi_sha256": "4fc0e1d34a1e1e8e863182de5764ce1b5c1b01a75daa20ee51f60dd2dfd3d63d"
+    },
+    {
+      "path": "prompts/troubleshoot.md",
+      "scope": "prompts",
+      "skill": "troubleshoot",
+      "class": "pi-only",
+      "pi_sha256": "86c961101054d9eac3ba3f241fa77d5e95db995b24dd560200842178676a566a"
+    },
+    {
+      "path": "prompts/ultraqa.md",
+      "scope": "prompts",
+      "skill": "ultraqa",
+      "class": "pi-only",
+      "pi_sha256": "bd22d859780d49e7c2807d39356499c28736e02c5679a96b640c86342238962e"
+    },
+    {
+      "path": "prompts/ultrawork.md",
+      "scope": "prompts",
+      "skill": "ultrawork",
+      "class": "pi-only",
+      "pi_sha256": "54109691e75f64a63c9622ee0bf2d644197b982866917d4c0c18c3d2637b8055"
+    },
+    {
+      "path": "prompts/write-plan.md",
+      "scope": "prompts",
+      "skill": "write-plan",
+      "class": "pi-only",
+      "pi_sha256": "30da91f4a2434a4fabb5db1d9dd5c62ac45abaf15d0b71660a882fd7754127d1"
+    },
+    {
+      "path": "skills/ai-slop-cleaner/SKILL.md",
+      "scope": "skills",
+      "skill": "ai-slop-cleaner",
+      "class": "pi-only",
+      "pi_sha256": "4b4b106e94bc4e981004ee5d1148a36d8be94d98ea814241fb3fa0426789fcce"
+    },
+    {
+      "path": "skills/autopilot/SKILL.md",
+      "scope": "skills",
+      "skill": "autopilot",
+      "class": "pi-only",
+      "pi_sha256": "2334cf4e06a57c42bef80ca977e29b49dd9c7d19da6be9b027cbfc30536e3056"
+    },
+    {
+      "path": "skills/brainstorming/SKILL.md",
+      "scope": "skills",
+      "skill": "brainstorming",
+      "class": "tracked-both-changed",
+      "pi_sha256": "ba5cce674478fd81b0082ab44a392a906267fc27d273cab0f08be72a0cd5d0a0",
+      "v5_0_0_sha256": "b3c4258ef82ace5729a46367750bd967707d3a03ff4ec7ce7b588abbd637cb38",
+      "v5_1_0_sha256": "bba47904a7f6bbee3bf8a107ebbe84e65d392be683bbb898ded736b29e415f90"
+    },
+    {
+      "path": "skills/brainstorming/scripts/frame-template.html",
+      "scope": "skills",
+      "skill": "brainstorming",
+      "class": "upstream-only-new",
+      "v5_1_0_sha256": "fb22ba9d47f3b83b56e0a95d52a3c2727db03b0d4365078d92c850293a62457b"
+    },
+    {
+      "path": "skills/brainstorming/scripts/helper.js",
+      "scope": "skills",
+      "skill": "brainstorming",
+      "class": "upstream-only-new",
+      "v5_1_0_sha256": "e763d82f32b4ebb320be2f0d08449d3e5a0585778edf5c407c1fdab3f39976a5"
+    },
+    {
+      "path": "skills/brainstorming/scripts/server.cjs",
+      "scope": "skills",
+      "skill": "brainstorming",
+      "class": "upstream-only-new",
+      "v5_1_0_sha256": "ea81185f581897c67d4b417eeb9bc7a158c50e0932c73047054fe53efc2683ef"
+    },
+    {
+      "path": "skills/brainstorming/scripts/start-server.sh",
+      "scope": "skills",
+      "skill": "brainstorming",
+      "class": "upstream-only-new",
+      "v5_1_0_sha256": "3442a54b5ee5511637d27bf696e092b72f94c2324f40b5ba4410da4dd0c23bc8"
+    },
+    {
+      "path": "skills/brainstorming/scripts/stop-server.sh",
+      "scope": "skills",
+      "skill": "brainstorming",
+      "class": "upstream-only-new",
+      "v5_1_0_sha256": "f65b7634a27343eab2086bdb6c59ba78695685f471b5a577b08a8817f7c50600"
+    },
+    {
+      "path": "skills/brainstorming/spec-document-reviewer-prompt.md",
+      "scope": "skills",
+      "skill": "brainstorming",
+      "class": "tracked-upstream-updated",
+      "pi_sha256": "c9a094a4c8f8b5a549db1cfd44c364e82b849e60cc9fc97ccb6068f78e28658e",
+      "v5_0_0_sha256": "c9a094a4c8f8b5a549db1cfd44c364e82b849e60cc9fc97ccb6068f78e28658e",
+      "v5_1_0_sha256": "12cb5ed58aef41b8da6fbb505547c71ca3f5658c83b66ca6e556c936308b3189"
+    },
+    {
+      "path": "skills/brainstorming/visual-companion.md",
+      "scope": "skills",
+      "skill": "brainstorming",
+      "class": "missing-supporting-file",
+      "v5_0_0_sha256": "1d7942a5b77d7e2ee33c09d2212807898ef1460160d4191d02c548253852ae39",
+      "v5_1_0_sha256": "a2bc6fc47d0df1df981d02f707a16225b147f462e7059175ad2bc5e6dd29fcae"
+    },
+    {
+      "path": "skills/cancel/SKILL.md",
+      "scope": "skills",
+      "skill": "cancel",
+      "class": "pi-only",
+      "pi_sha256": "34e68c94f63738a221f46cff3312f7e7ab5860f80c9e2045b5ee98819cb2b3fb"
+    },
+    {
+      "path": "skills/code-review/SKILL.md",
+      "scope": "skills",
+      "skill": "code-review",
+      "class": "pi-only",
+      "pi_sha256": "f07307499d9603f607dbc78b174c12c2ef4b0d78d94d9485e709706e438def0b"
+    },
+    {
+      "path": "skills/code-review/false-positives.md",
+      "scope": "skills",
+      "skill": "code-review",
+      "class": "pi-only",
+      "pi_sha256": "4e70c2703dfb4918d5515d3bd69803f1d2031f80892130bcded3622b3e5443bd"
+    },
+    {
+      "path": "skills/code-review/issue-validator-prompt.md",
+      "scope": "skills",
+      "skill": "code-review",
+      "class": "pi-only",
+      "pi_sha256": "c7b4395c54154c911d9bfc253a81d45a3f38c1ddd079d77772338737b78d9497"
+    },
+    {
+      "path": "skills/code-review/model-config.md",
+      "scope": "skills",
+      "skill": "code-review",
+      "class": "pi-only",
+      "pi_sha256": "1c9a91ad1da771bf8a377d38e7cd384d62164130e980dedc934b1b0b173efb46"
+    },
+    {
+      "path": "skills/deep-interview/SKILL.md",
+      "scope": "skills",
+      "skill": "deep-interview",
+      "class": "pi-only",
+      "pi_sha256": "0f00774e7049038f64e83cb74800ed369996b97d3e2a0bf37ec6526db9d47adf"
+    },
+    {
+      "path": "skills/deepinit/SKILL.md",
+      "scope": "skills",
+      "skill": "deepinit",
+      "class": "pi-only",
+      "pi_sha256": "bdc637b1202b3a64986ddfe6854a3a0e0710c3e6b55fd5b359a87b494a1d9e18"
+    },
+    {
+      "path": "skills/deepsearch/SKILL.md",
+      "scope": "skills",
+      "skill": "deepsearch",
+      "class": "pi-only",
+      "pi_sha256": "d0fb186965966f6d535b6d45d757e2760a029d6c8bb8780d5b94ead97d47ff99"
+    },
+    {
+      "path": "skills/dispatching-parallel-agents/SKILL.md",
+      "scope": "skills",
+      "skill": "dispatching-parallel-agents",
+      "class": "tracked-both-changed",
+      "pi_sha256": "418d2faa21855f28135df0c98dcbc2844feb78c62e490b27994d39a8ef0c98a8",
+      "v5_0_0_sha256": "c628917689ccc12ce9991615db6824d44c4fe71f8427cd959560aebe6a1a6476",
+      "v5_1_0_sha256": "76806091c7f923ba2596546b19cccd98a08e57a68745df77c3a7b998fe838e2b"
+    },
+    {
+      "path": "skills/ecomode/SKILL.md",
+      "scope": "skills",
+      "skill": "ecomode",
+      "class": "pi-only",
+      "pi_sha256": "d97c40a9120aa6cb0631f440f98b55fdbcd025cc7137517566fc63611e67f49c"
+    },
+    {
+      "path": "skills/executing-plans/SKILL.md",
+      "scope": "skills",
+      "skill": "executing-plans",
+      "class": "tracked-both-changed",
+      "pi_sha256": "182196cf33e9f56de0c9e40f586ea2aa7f11157dd1acb30812217e2c8174a354",
+      "v5_0_0_sha256": "a711f83fb762e2ea0fa151f598893da9911a408895c91cc7a7e0770dd59a27b3",
+      "v5_1_0_sha256": "e2102f11631433939f162d383d769f8257d859d6639e0e14969cda3ef0a95eca"
+    },
+    {
+      "path": "skills/external-context/SKILL.md",
+      "scope": "skills",
+      "skill": "external-context",
+      "class": "pi-only",
+      "pi_sha256": "51235ce6a729145e50b884b0d7c1c253df532a595d1846ead81d8176705bf200"
+    },
+    {
+      "path": "skills/finishing-a-development-branch/SKILL.md",
+      "scope": "skills",
+      "skill": "finishing-a-development-branch",
+      "class": "tracked-upstream-updated",
+      "pi_sha256": "dd2f82c6dc8582b621f9eb57fcb65f557f88eadf872727ac81d0840ae12c504e",
+      "v5_0_0_sha256": "dd2f82c6dc8582b621f9eb57fcb65f557f88eadf872727ac81d0840ae12c504e",
+      "v5_1_0_sha256": "5c8d4b59aedb14c94e2f5d787a3265e858e8f53d4ceffe7ff1c15878a52b0e91"
+    },
+    {
+      "path": "skills/learner/SKILL.md",
+      "scope": "skills",
+      "skill": "learner",
+      "class": "pi-only",
+      "pi_sha256": "e5ffe5d0888be9348c684cd19b65ee43f9b337189b56d43f878d5d3101b0d4cc"
+    },
+    {
+      "path": "skills/plan/SKILL.md",
+      "scope": "skills",
+      "skill": "plan",
+      "class": "pi-only",
+      "pi_sha256": "35822b89c88db5fa23b5a462f5bc04d92d559f04d6b2fabb01675d19a94b9b1f"
+    },
+    {
+      "path": "skills/ralph/SKILL.md",
+      "scope": "skills",
+      "skill": "ralph",
+      "class": "pi-only",
+      "pi_sha256": "3b3b20fc9b0daf87587055f26b4678b6a2e829472821b94d081a0c15d613aca0"
+    },
+    {
+      "path": "skills/ralplan/SKILL.md",
+      "scope": "skills",
+      "skill": "ralplan",
+      "class": "pi-only",
+      "pi_sha256": "5de77930b2c23a80b145489348f0c3a068c85395a97912f3c825cd1820938647"
+    },
+    {
+      "path": "skills/receiving-code-review/SKILL.md",
+      "scope": "skills",
+      "skill": "receiving-code-review",
+      "class": "tracked-clean",
+      "pi_sha256": "c9382e92b8f32363566068ecfed19d3b2651eaf40d3942b24840f839dedfc406",
+      "v5_0_0_sha256": "c9382e92b8f32363566068ecfed19d3b2651eaf40d3942b24840f839dedfc406",
+      "v5_1_0_sha256": "c9382e92b8f32363566068ecfed19d3b2651eaf40d3942b24840f839dedfc406"
+    },
+    {
+      "path": "skills/requesting-code-review/SKILL.md",
+      "scope": "skills",
+      "skill": "requesting-code-review",
+      "class": "tracked-both-changed",
+      "pi_sha256": "59e077662a127b929b16137383739734ad87dfae4e633d4488fc13bce2259971",
+      "v5_0_0_sha256": "1c9e975642c859c407bc4bbc9c06a171bf9ff88267300def1e02f46047ca5ad9",
+      "v5_1_0_sha256": "5a3a44a3667800e2dc836829c6b92fada51e6dc58ac144ec05fe59f47d6bcd84"
+    },
+    {
+      "path": "skills/requesting-code-review/code-reviewer.md",
+      "scope": "skills",
+      "skill": "requesting-code-review",
+      "class": "tracked-upstream-updated",
+      "pi_sha256": "7f5328dca12cb200005ae9d4386f63a9b0acb735ece57f82db206b4a3189ccae",
+      "v5_0_0_sha256": "7f5328dca12cb200005ae9d4386f63a9b0acb735ece57f82db206b4a3189ccae",
+      "v5_1_0_sha256": "595d91d05d5ecba530bd52e1e53c5173d820ab5d4bc223eb7820d69a9ab1c403"
+    },
+    {
+      "path": "skills/security-review/SKILL.md",
+      "scope": "skills",
+      "skill": "security-review",
+      "class": "pi-only",
+      "pi_sha256": "59ee81951a09f661876632ed1d2d80e09db13aff0827ea32770553377cb7ea4a"
+    },
+    {
+      "path": "skills/security-review/exclusions.md",
+      "scope": "skills",
+      "skill": "security-review",
+      "class": "pi-only",
+      "pi_sha256": "d1850c4aea7588c0b13db18260bcb6b0d27d53ba54bd056132f016bcd01eecdf"
+    },
+    {
+      "path": "skills/security-review/security-prompt.md",
+      "scope": "skills",
+      "skill": "security-review",
+      "class": "pi-only",
+      "pi_sha256": "c68728bd35cef6dd30c815bd4c735bd03a7602e7d16b75878e7b841e2eaa50da"
+    },
+    {
+      "path": "skills/simplify/SKILL.md",
+      "scope": "skills",
+      "skill": "simplify",
+      "class": "pi-only",
+      "pi_sha256": "f327d2177b02c3a91ea4b9898ebac66656dd1af8f3f0ed1ed9d114a1592a2d47"
+    },
+    {
+      "path": "skills/subagent-driven-development/SKILL.md",
+      "scope": "skills",
+      "skill": "subagent-driven-development",
+      "class": "tracked-both-changed",
+      "pi_sha256": "4322255412125e7c0fdcdc42d265e5f86fded7118ae1603d2074ecc7b9eb6347",
+      "v5_0_0_sha256": "bb09d067ab620b7f4e5024f2ea8e3cfd7c9fefb29e37b29790e735a3ed3b59ea",
+      "v5_1_0_sha256": "905a2b9be59b734dbe166525ad31dcaaf712a75926135adee1f554557aba5744"
+    },
+    {
+      "path": "skills/subagent-driven-development/code-quality-reviewer-prompt.md",
+      "scope": "skills",
+      "skill": "subagent-driven-development",
+      "class": "tracked-upstream-updated",
+      "pi_sha256": "06d1e7c2287e5a00bd1809bf39038abd5f413b4cf917c37d30f00c48f6293421",
+      "v5_0_0_sha256": "06d1e7c2287e5a00bd1809bf39038abd5f413b4cf917c37d30f00c48f6293421",
+      "v5_1_0_sha256": "2eeb3bf63fccfbee042812dc94e7032048603f0f8c3827b4b53af9e4cef19b30"
+    },
+    {
+      "path": "skills/subagent-driven-development/implementer-prompt.md",
+      "scope": "skills",
+      "skill": "subagent-driven-development",
+      "class": "tracked-clean",
+      "pi_sha256": "a416193f881e5a712c988fffabfe1d5a97bffcd091eb95577c84fe2136588617",
+      "v5_0_0_sha256": "a416193f881e5a712c988fffabfe1d5a97bffcd091eb95577c84fe2136588617",
+      "v5_1_0_sha256": "a416193f881e5a712c988fffabfe1d5a97bffcd091eb95577c84fe2136588617"
+    },
+    {
+      "path": "skills/subagent-driven-development/spec-reviewer-prompt.md",
+      "scope": "skills",
+      "skill": "subagent-driven-development",
+      "class": "tracked-clean",
+      "pi_sha256": "631980e472eec5394de8b89b69d432e54fd3f7f523ecf9afa7eb4cda0c9b2baf",
+      "v5_0_0_sha256": "631980e472eec5394de8b89b69d432e54fd3f7f523ecf9afa7eb4cda0c9b2baf",
+      "v5_1_0_sha256": "631980e472eec5394de8b89b69d432e54fd3f7f523ecf9afa7eb4cda0c9b2baf"
+    },
+    {
+      "path": "skills/systematic-debugging/CREATION-LOG.md",
+      "scope": "skills",
+      "skill": "systematic-debugging",
+      "class": "missing-supporting-file",
+      "v5_0_0_sha256": "b482ef9a918fbfc6c369729e8160633ddfa2332466dd362ee73f1527c239ef8b",
+      "v5_1_0_sha256": "c24733a5b1821bd6bed1fc950261f0b9f4e90097e0bbb96459d8179713730789"
+    },
+    {
+      "path": "skills/systematic-debugging/SKILL.md",
+      "scope": "skills",
+      "skill": "systematic-debugging",
+      "class": "tracked-clean",
+      "pi_sha256": "4999cb851360485eca5074e727bbdd62ef20549c5d5b01216fcbf5831badb473",
+      "v5_0_0_sha256": "4999cb851360485eca5074e727bbdd62ef20549c5d5b01216fcbf5831badb473",
+      "v5_1_0_sha256": "4999cb851360485eca5074e727bbdd62ef20549c5d5b01216fcbf5831badb473"
+    },
+    {
+      "path": "skills/systematic-debugging/condition-based-waiting-example.ts",
+      "scope": "skills",
+      "skill": "systematic-debugging",
+      "class": "tracked-clean",
+      "pi_sha256": "40ae5ebe497fdf310200e43fe986552546d0a22837c0d39e855db1cfd33eb88e",
+      "v5_0_0_sha256": "40ae5ebe497fdf310200e43fe986552546d0a22837c0d39e855db1cfd33eb88e",
+      "v5_1_0_sha256": "40ae5ebe497fdf310200e43fe986552546d0a22837c0d39e855db1cfd33eb88e"
+    },
+    {
+      "path": "skills/systematic-debugging/condition-based-waiting.md",
+      "scope": "skills",
+      "skill": "systematic-debugging",
+      "class": "tracked-clean",
+      "pi_sha256": "e89fec8400d6cd50f43407cec9fab50976ba4d55d0ec2eb51c0bd68036b54c26",
+      "v5_0_0_sha256": "e89fec8400d6cd50f43407cec9fab50976ba4d55d0ec2eb51c0bd68036b54c26",
+      "v5_1_0_sha256": "e89fec8400d6cd50f43407cec9fab50976ba4d55d0ec2eb51c0bd68036b54c26"
+    },
+    {
+      "path": "skills/systematic-debugging/defense-in-depth.md",
+      "scope": "skills",
+      "skill": "systematic-debugging",
+      "class": "tracked-clean",
+      "pi_sha256": "1e175fb86fc357e58c6aebf5441e481e1b7868b4380c0456b63a17eefbd18ba7",
+      "v5_0_0_sha256": "1e175fb86fc357e58c6aebf5441e481e1b7868b4380c0456b63a17eefbd18ba7",
+      "v5_1_0_sha256": "1e175fb86fc357e58c6aebf5441e481e1b7868b4380c0456b63a17eefbd18ba7"
+    },
+    {
+      "path": "skills/systematic-debugging/find-polluter.sh",
+      "scope": "skills",
+      "skill": "systematic-debugging",
+      "class": "tracked-clean",
+      "pi_sha256": "6462747eae9b175ac145b78bcfaeab755654a75e32637f08eb633f065a9e1d7c",
+      "v5_0_0_sha256": "6462747eae9b175ac145b78bcfaeab755654a75e32637f08eb633f065a9e1d7c",
+      "v5_1_0_sha256": "6462747eae9b175ac145b78bcfaeab755654a75e32637f08eb633f065a9e1d7c"
+    },
+    {
+      "path": "skills/systematic-debugging/root-cause-tracing.md",
+      "scope": "skills",
+      "skill": "systematic-debugging",
+      "class": "tracked-upstream-updated",
+      "pi_sha256": "a81bee9448794d261b4aca8487c595d11ff4bd4e10a5f96bca1117dd32527050",
+      "v5_0_0_sha256": "a81bee9448794d261b4aca8487c595d11ff4bd4e10a5f96bca1117dd32527050",
+      "v5_1_0_sha256": "6b0622269e098ca1399e123e553fd385f0b6412d88ef0e9c4f5a8ea9cf1cec7b"
+    },
+    {
+      "path": "skills/systematic-debugging/test-academic.md",
+      "scope": "skills",
+      "skill": "systematic-debugging",
+      "class": "missing-supporting-file",
+      "v5_0_0_sha256": "fe2ba480d78ac0d686dc025f41c2a32a43d642bf533f91b0c6053a04d35d6486",
+      "v5_1_0_sha256": "fe2ba480d78ac0d686dc025f41c2a32a43d642bf533f91b0c6053a04d35d6486"
+    },
+    {
+      "path": "skills/systematic-debugging/test-pressure-1.md",
+      "scope": "skills",
+      "skill": "systematic-debugging",
+      "class": "missing-supporting-file",
+      "v5_0_0_sha256": "0b6a915db0054577819834c79be9eb614e97bddba10d73768e1fbe91cfed048a",
+      "v5_1_0_sha256": "0b6a915db0054577819834c79be9eb614e97bddba10d73768e1fbe91cfed048a"
+    },
+    {
+      "path": "skills/systematic-debugging/test-pressure-2.md",
+      "scope": "skills",
+      "skill": "systematic-debugging",
+      "class": "missing-supporting-file",
+      "v5_0_0_sha256": "b2030aeffba07050e8ad573ddf87486457c4a016a786bb326235bebd856f2016",
+      "v5_1_0_sha256": "b2030aeffba07050e8ad573ddf87486457c4a016a786bb326235bebd856f2016"
+    },
+    {
+      "path": "skills/systematic-debugging/test-pressure-3.md",
+      "scope": "skills",
+      "skill": "systematic-debugging",
+      "class": "missing-supporting-file",
+      "v5_0_0_sha256": "96b50a52e2c7989c9cf20fb752c47c1e9a3a70dc362f8f7989f8f5b64dac7708",
+      "v5_1_0_sha256": "96b50a52e2c7989c9cf20fb752c47c1e9a3a70dc362f8f7989f8f5b64dac7708"
+    },
+    {
+      "path": "skills/test-driven-development/SKILL.md",
+      "scope": "skills",
+      "skill": "test-driven-development",
+      "class": "tracked-clean",
+      "pi_sha256": "7dee67b4af6bdccc7a914ca34533184d64592d0f5b23aeae631538168db14994",
+      "v5_0_0_sha256": "7dee67b4af6bdccc7a914ca34533184d64592d0f5b23aeae631538168db14994",
+      "v5_1_0_sha256": "7dee67b4af6bdccc7a914ca34533184d64592d0f5b23aeae631538168db14994"
+    },
+    {
+      "path": "skills/test-driven-development/testing-anti-patterns.md",
+      "scope": "skills",
+      "skill": "test-driven-development",
+      "class": "tracked-clean",
+      "pi_sha256": "bde453bc258f06543987477c837939afaa774ea2acbd9f308d702fc452bc4283",
+      "v5_0_0_sha256": "bde453bc258f06543987477c837939afaa774ea2acbd9f308d702fc452bc4283",
+      "v5_1_0_sha256": "bde453bc258f06543987477c837939afaa774ea2acbd9f308d702fc452bc4283"
+    },
+    {
+      "path": "skills/trace/SKILL.md",
+      "scope": "skills",
+      "skill": "trace",
+      "class": "pi-only",
+      "pi_sha256": "efdecf0c96381879cf4d9df65401529803d7b969f14d4a198567ee8204cac775"
+    },
+    {
+      "path": "skills/troubleshooting/SKILL.md",
+      "scope": "skills",
+      "skill": "troubleshooting",
+      "class": "pi-only",
+      "pi_sha256": "e254da49536c37a269b14c95012244d96562a1f0a1ba41d019c433add6bf00ba"
+    },
+    {
+      "path": "skills/ultraqa/SKILL.md",
+      "scope": "skills",
+      "skill": "ultraqa",
+      "class": "pi-only",
+      "pi_sha256": "d1a4b9abcd9e51d414175c384dcbbd4855a602ec8ac2eb23a66763839b81ea0c"
+    },
+    {
+      "path": "skills/ultrawork/SKILL.md",
+      "scope": "skills",
+      "skill": "ultrawork",
+      "class": "pi-only",
+      "pi_sha256": "72a56325cc7efdeaee454df10ea44677f2defc5d5e90d6ea727991aaaa78598f"
+    },
+    {
+      "path": "skills/using-git-worktrees/SKILL.md",
+      "scope": "skills",
+      "skill": "using-git-worktrees",
+      "class": "tracked-both-changed",
+      "pi_sha256": "049ccf338ca01073b4ac7a98be8d80d121ad95ad29fd06689f4a8fae24d791f1",
+      "v5_0_0_sha256": "de9dcde34840eee074047ec327d4ea6ca4954c5a73a6d874dc48f25fe46c9e7c",
+      "v5_1_0_sha256": "085a45ee3de432bdb2768011591d9a882cb6c759e2317f379226451c5618fe8e"
+    },
+    {
+      "path": "skills/using-superpowers/SKILL.md",
+      "scope": "skills",
+      "skill": "using-superpowers",
+      "class": "tracked-both-changed",
+      "pi_sha256": "b2782f23e3d8f6f4092b580fb2003e08deecdb5be9cf3aee358e3c28741bb257",
+      "v5_0_0_sha256": "e243d086576164f73ae92df052150a34728b873e9f3aaf5b736e234866b7e2f1",
+      "v5_1_0_sha256": "316e29381219adf0cac62190c67aeabf427d6e6e5f2735541d502b3d339be7aa"
+    },
+    {
+      "path": "skills/using-superpowers/references/codex-tools.md",
+      "scope": "skills",
+      "skill": "using-superpowers",
+      "class": "missing-supporting-file",
+      "v5_0_0_sha256": "d631e7dedadf595f87db027bdbd9c7e8fb9f0623ec1d5f1db044ba738dedbcfc",
+      "v5_1_0_sha256": "37e06103a352516dcec2eb326f990d50c6728b571135cc7b54cbbb8902c451e0"
+    },
+    {
+      "path": "skills/using-superpowers/references/copilot-tools.md",
+      "scope": "skills",
+      "skill": "using-superpowers",
+      "class": "upstream-only-new",
+      "v5_1_0_sha256": "9fb400a432d31494c6d764506f04227c4b8d89e27a09f84da9cc2b75998f2db6"
+    },
+    {
+      "path": "skills/using-superpowers/references/gemini-tools.md",
+      "scope": "skills",
+      "skill": "using-superpowers",
+      "class": "upstream-only-new",
+      "v5_1_0_sha256": "a66092fb2dd2c69b6b6d1098feaf456614521fd7b887cf7cb4160c8040ed1d62"
+    },
+    {
+      "path": "skills/using-superpowers/references/pi-tools.md",
+      "scope": "skills",
+      "skill": "using-superpowers",
+      "class": "pi-only",
+      "pi_sha256": "8b881fe6a88723442d86425117b28e30f36aea3331ba1d53ee2a5928e75e27c4"
+    },
+    {
+      "path": "skills/verification-before-completion/SKILL.md",
+      "scope": "skills",
+      "skill": "verification-before-completion",
+      "class": "tracked-with-local-edits",
+      "pi_sha256": "020f9c7a49708c7f5a9d9684d25b796d508b20e26144e5f8d9e07f5003f87de4",
+      "v5_0_0_sha256": "ea52d15aabaf72bc6b558efe2c126f161b53961090ddcd712000273bfe8c7b6c",
+      "v5_1_0_sha256": "ea52d15aabaf72bc6b558efe2c126f161b53961090ddcd712000273bfe8c7b6c"
+    },
+    {
+      "path": "skills/writing-plans/SKILL.md",
+      "scope": "skills",
+      "skill": "writing-plans",
+      "class": "tracked-both-changed",
+      "pi_sha256": "09b397bd54d5a018b90bb0e2a717f85287dce35cb2b6ac9d74d4437c1355d7a9",
+      "v5_0_0_sha256": "36f2e3326b92a417f8dd60d123c68d06e9e0b7362e439fe839d4b78ad7c55cfd",
+      "v5_1_0_sha256": "4fd4627d2c02367879c0307d7249270bed633317ff9be82e926a6d57bf5d331b"
+    },
+    {
+      "path": "skills/writing-plans/plan-document-reviewer-prompt.md",
+      "scope": "skills",
+      "skill": "writing-plans",
+      "class": "tracked-upstream-updated",
+      "pi_sha256": "925545528381a1fafea3e9f78132213726a908113e161a67f33bc1b15338e314",
+      "v5_0_0_sha256": "925545528381a1fafea3e9f78132213726a908113e161a67f33bc1b15338e314",
+      "v5_1_0_sha256": "6fce2aa83c63715697e9dd86050c820716100b91efbd9f12bab8477ecc060256"
+    },
+    {
+      "path": "skills/writing-skills/SKILL.md",
+      "scope": "skills",
+      "skill": "writing-skills",
+      "class": "tracked-upstream-updated",
+      "pi_sha256": "d83a09d6a1c6976f6cc2f40addeae653a4a6eb5903097ebc365d90242e00e379",
+      "v5_0_0_sha256": "d83a09d6a1c6976f6cc2f40addeae653a4a6eb5903097ebc365d90242e00e379",
+      "v5_1_0_sha256": "38ba648975ae6ba512d6695676f146163db61a496b867f716f4bdfb0ee3aca3e"
+    },
+    {
+      "path": "skills/writing-skills/anthropic-best-practices.md",
+      "scope": "skills",
+      "skill": "writing-skills",
+      "class": "tracked-upstream-updated",
+      "pi_sha256": "3e8b909316d7ff2084f04947e85d4fd1691c9ceb02105542139fe2e3a0e26c26",
+      "v5_0_0_sha256": "3e8b909316d7ff2084f04947e85d4fd1691c9ceb02105542139fe2e3a0e26c26",
+      "v5_1_0_sha256": "20914c2fda31670c75fe91710e18a53d413ce0d00b5102acfa251d75c9226e3f"
+    },
+    {
+      "path": "skills/writing-skills/examples/CLAUDE_MD_TESTING.md",
+      "scope": "skills",
+      "skill": "writing-skills",
+      "class": "missing-supporting-file",
+      "v5_0_0_sha256": "0b379a3415e185d3c434b3ad283d8aa132f3022c2a4f210f168865b5986bcef0",
+      "v5_1_0_sha256": "0b379a3415e185d3c434b3ad283d8aa132f3022c2a4f210f168865b5986bcef0"
+    },
+    {
+      "path": "skills/writing-skills/graphviz-conventions.dot",
+      "scope": "skills",
+      "skill": "writing-skills",
+      "class": "tracked-clean",
+      "pi_sha256": "e2890a593c91370e384b42f2f67b1a6232c9e69dddea7891a0c1c46d7b20b694",
+      "v5_0_0_sha256": "e2890a593c91370e384b42f2f67b1a6232c9e69dddea7891a0c1c46d7b20b694",
+      "v5_1_0_sha256": "e2890a593c91370e384b42f2f67b1a6232c9e69dddea7891a0c1c46d7b20b694"
+    },
+    {
+      "path": "skills/writing-skills/persuasion-principles.md",
+      "scope": "skills",
+      "skill": "writing-skills",
+      "class": "tracked-clean",
+      "pi_sha256": "c3c84f572a51dd8b6d4fc6e5cbdc2bc3b9e07ba381a45bdabfce7ad2894dd828",
+      "v5_0_0_sha256": "c3c84f572a51dd8b6d4fc6e5cbdc2bc3b9e07ba381a45bdabfce7ad2894dd828",
+      "v5_1_0_sha256": "c3c84f572a51dd8b6d4fc6e5cbdc2bc3b9e07ba381a45bdabfce7ad2894dd828"
+    },
+    {
+      "path": "skills/writing-skills/render-graphs.js",
+      "scope": "skills",
+      "skill": "writing-skills",
+      "class": "missing-supporting-file",
+      "v5_0_0_sha256": "ccda971a87bb185f8febf81c56b556a20d026fa980c17b35fa3e8824fbb37852",
+      "v5_1_0_sha256": "ccda971a87bb185f8febf81c56b556a20d026fa980c17b35fa3e8824fbb37852"
+    },
+    {
+      "path": "skills/writing-skills/testing-skills-with-subagents.md",
+      "scope": "skills",
+      "skill": "writing-skills",
+      "class": "tracked-clean",
+      "pi_sha256": "c711346852c911b24a84aa161e0cff06a4cd7f4e2fa9e9c0a266cead5afcbade",
+      "v5_0_0_sha256": "c711346852c911b24a84aa161e0cff06a4cd7f4e2fa9e9c0a266cead5afcbade",
+      "v5_1_0_sha256": "c711346852c911b24a84aa161e0cff06a4cd7f4e2fa9e9c0a266cead5afcbade"
+    }
+  ],
+  "skills_by_status": {
+    "agents:analyst": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/analyst.md": "pi-only"
+      }
+    },
+    "agents:architect": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/architect.md": "pi-only"
+      }
+    },
+    "agents:bug-hunter": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/bug-hunter.md": "pi-only"
+      }
+    },
+    "agents:code-reviewer": {
+      "scope": "agents",
+      "dominant_class": "upstream-removed",
+      "file_classes": {
+        "agents/code-reviewer.md": "upstream-removed"
+      }
+    },
+    "agents:code-simplifier": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/code-simplifier.md": "pi-only"
+      }
+    },
+    "agents:critic": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/critic.md": "pi-only"
+      }
+    },
+    "agents:debugger": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/debugger.md": "pi-only"
+      }
+    },
+    "agents:designer": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/designer.md": "pi-only"
+      }
+    },
+    "agents:document-specialist": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/document-specialist.md": "pi-only"
+      }
+    },
+    "agents:executor": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/executor.md": "pi-only"
+      }
+    },
+    "agents:explore": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/explore.md": "pi-only"
+      }
+    },
+    "agents:git-master": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/git-master.md": "pi-only"
+      }
+    },
+    "agents:issue-validator": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/issue-validator.md": "pi-only"
+      }
+    },
+    "agents:planner": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/planner.md": "pi-only"
+      }
+    },
+    "agents:qa-tester": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/qa-tester.md": "pi-only"
+      }
+    },
+    "agents:researcher": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/researcher.md": "pi-only"
+      }
+    },
+    "agents:scientist": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/scientist.md": "pi-only"
+      }
+    },
+    "agents:scout": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/scout.md": "pi-only"
+      }
+    },
+    "agents:security-reviewer": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/security-reviewer.md": "pi-only"
+      }
+    },
+    "agents:test-engineer": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/test-engineer.md": "pi-only"
+      }
+    },
+    "agents:tracer": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/tracer.md": "pi-only"
+      }
+    },
+    "agents:verifier": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/verifier.md": "pi-only"
+      }
+    },
+    "agents:vision": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/vision.md": "pi-only"
+      }
+    },
+    "agents:worker": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/worker.md": "pi-only"
+      }
+    },
+    "agents:writer": {
+      "scope": "agents",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "agents/writer.md": "pi-only"
+      }
+    },
+    "prompts:ai-slop-cleaner": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/ai-slop-cleaner.md": "pi-only"
+      }
+    },
+    "prompts:autopilot": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/autopilot.md": "pi-only"
+      }
+    },
+    "prompts:brainstorm": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/brainstorm.md": "pi-only"
+      }
+    },
+    "prompts:cancel": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/cancel.md": "pi-only"
+      }
+    },
+    "prompts:code-review": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/code-review.md": "pi-only"
+      }
+    },
+    "prompts:deep-interview": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/deep-interview.md": "pi-only"
+      }
+    },
+    "prompts:deepinit": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/deepinit.md": "pi-only"
+      }
+    },
+    "prompts:deepsearch": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/deepsearch.md": "pi-only"
+      }
+    },
+    "prompts:ecomode": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/ecomode.md": "pi-only"
+      }
+    },
+    "prompts:execute-plan": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/execute-plan.md": "pi-only"
+      }
+    },
+    "prompts:external-context": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/external-context.md": "pi-only"
+      }
+    },
+    "prompts:learner": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/learner.md": "pi-only"
+      }
+    },
+    "prompts:plan": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/plan.md": "pi-only"
+      }
+    },
+    "prompts:ralph": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/ralph.md": "pi-only"
+      }
+    },
+    "prompts:ralplan": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/ralplan.md": "pi-only"
+      }
+    },
+    "prompts:security-review": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/security-review.md": "pi-only"
+      }
+    },
+    "prompts:simplify": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/simplify.md": "pi-only"
+      }
+    },
+    "prompts:trace": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/trace.md": "pi-only"
+      }
+    },
+    "prompts:troubleshoot": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/troubleshoot.md": "pi-only"
+      }
+    },
+    "prompts:ultraqa": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/ultraqa.md": "pi-only"
+      }
+    },
+    "prompts:ultrawork": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/ultrawork.md": "pi-only"
+      }
+    },
+    "prompts:write-plan": {
+      "scope": "prompts",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "prompts/write-plan.md": "pi-only"
+      }
+    },
+    "skills:ai-slop-cleaner": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/ai-slop-cleaner/SKILL.md": "pi-only"
+      }
+    },
+    "skills:autopilot": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/autopilot/SKILL.md": "pi-only"
+      }
+    },
+    "skills:brainstorming": {
+      "scope": "skills",
+      "dominant_class": "tracked-both-changed",
+      "file_classes": {
+        "skills/brainstorming/SKILL.md": "tracked-both-changed",
+        "skills/brainstorming/scripts/frame-template.html": "upstream-only-new",
+        "skills/brainstorming/scripts/helper.js": "upstream-only-new",
+        "skills/brainstorming/scripts/server.cjs": "upstream-only-new",
+        "skills/brainstorming/scripts/start-server.sh": "upstream-only-new",
+        "skills/brainstorming/scripts/stop-server.sh": "upstream-only-new",
+        "skills/brainstorming/spec-document-reviewer-prompt.md": "tracked-upstream-updated",
+        "skills/brainstorming/visual-companion.md": "missing-supporting-file"
+      }
+    },
+    "skills:cancel": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/cancel/SKILL.md": "pi-only"
+      }
+    },
+    "skills:code-review": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/code-review/SKILL.md": "pi-only",
+        "skills/code-review/false-positives.md": "pi-only",
+        "skills/code-review/issue-validator-prompt.md": "pi-only",
+        "skills/code-review/model-config.md": "pi-only"
+      }
+    },
+    "skills:deep-interview": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/deep-interview/SKILL.md": "pi-only"
+      }
+    },
+    "skills:deepinit": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/deepinit/SKILL.md": "pi-only"
+      }
+    },
+    "skills:deepsearch": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/deepsearch/SKILL.md": "pi-only"
+      }
+    },
+    "skills:dispatching-parallel-agents": {
+      "scope": "skills",
+      "dominant_class": "tracked-both-changed",
+      "file_classes": {
+        "skills/dispatching-parallel-agents/SKILL.md": "tracked-both-changed"
+      }
+    },
+    "skills:ecomode": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/ecomode/SKILL.md": "pi-only"
+      }
+    },
+    "skills:executing-plans": {
+      "scope": "skills",
+      "dominant_class": "tracked-both-changed",
+      "file_classes": {
+        "skills/executing-plans/SKILL.md": "tracked-both-changed"
+      }
+    },
+    "skills:external-context": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/external-context/SKILL.md": "pi-only"
+      }
+    },
+    "skills:finishing-a-development-branch": {
+      "scope": "skills",
+      "dominant_class": "tracked-upstream-updated",
+      "file_classes": {
+        "skills/finishing-a-development-branch/SKILL.md": "tracked-upstream-updated"
+      }
+    },
+    "skills:learner": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/learner/SKILL.md": "pi-only"
+      }
+    },
+    "skills:plan": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/plan/SKILL.md": "pi-only"
+      }
+    },
+    "skills:ralph": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/ralph/SKILL.md": "pi-only"
+      }
+    },
+    "skills:ralplan": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/ralplan/SKILL.md": "pi-only"
+      }
+    },
+    "skills:receiving-code-review": {
+      "scope": "skills",
+      "dominant_class": "tracked-clean",
+      "file_classes": {
+        "skills/receiving-code-review/SKILL.md": "tracked-clean"
+      }
+    },
+    "skills:requesting-code-review": {
+      "scope": "skills",
+      "dominant_class": "tracked-both-changed",
+      "file_classes": {
+        "skills/requesting-code-review/SKILL.md": "tracked-both-changed",
+        "skills/requesting-code-review/code-reviewer.md": "tracked-upstream-updated"
+      }
+    },
+    "skills:security-review": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/security-review/SKILL.md": "pi-only",
+        "skills/security-review/exclusions.md": "pi-only",
+        "skills/security-review/security-prompt.md": "pi-only"
+      }
+    },
+    "skills:simplify": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/simplify/SKILL.md": "pi-only"
+      }
+    },
+    "skills:subagent-driven-development": {
+      "scope": "skills",
+      "dominant_class": "tracked-both-changed",
+      "file_classes": {
+        "skills/subagent-driven-development/SKILL.md": "tracked-both-changed",
+        "skills/subagent-driven-development/code-quality-reviewer-prompt.md": "tracked-upstream-updated",
+        "skills/subagent-driven-development/implementer-prompt.md": "tracked-clean",
+        "skills/subagent-driven-development/spec-reviewer-prompt.md": "tracked-clean"
+      }
+    },
+    "skills:systematic-debugging": {
+      "scope": "skills",
+      "dominant_class": "missing-supporting-file",
+      "file_classes": {
+        "skills/systematic-debugging/CREATION-LOG.md": "missing-supporting-file",
+        "skills/systematic-debugging/SKILL.md": "tracked-clean",
+        "skills/systematic-debugging/condition-based-waiting-example.ts": "tracked-clean",
+        "skills/systematic-debugging/condition-based-waiting.md": "tracked-clean",
+        "skills/systematic-debugging/defense-in-depth.md": "tracked-clean",
+        "skills/systematic-debugging/find-polluter.sh": "tracked-clean",
+        "skills/systematic-debugging/root-cause-tracing.md": "tracked-upstream-updated",
+        "skills/systematic-debugging/test-academic.md": "missing-supporting-file",
+        "skills/systematic-debugging/test-pressure-1.md": "missing-supporting-file",
+        "skills/systematic-debugging/test-pressure-2.md": "missing-supporting-file",
+        "skills/systematic-debugging/test-pressure-3.md": "missing-supporting-file"
+      }
+    },
+    "skills:test-driven-development": {
+      "scope": "skills",
+      "dominant_class": "tracked-clean",
+      "file_classes": {
+        "skills/test-driven-development/SKILL.md": "tracked-clean",
+        "skills/test-driven-development/testing-anti-patterns.md": "tracked-clean"
+      }
+    },
+    "skills:trace": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/trace/SKILL.md": "pi-only"
+      }
+    },
+    "skills:troubleshooting": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/troubleshooting/SKILL.md": "pi-only"
+      }
+    },
+    "skills:ultraqa": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/ultraqa/SKILL.md": "pi-only"
+      }
+    },
+    "skills:ultrawork": {
+      "scope": "skills",
+      "dominant_class": "pi-only",
+      "file_classes": {
+        "skills/ultrawork/SKILL.md": "pi-only"
+      }
+    },
+    "skills:using-git-worktrees": {
+      "scope": "skills",
+      "dominant_class": "tracked-both-changed",
+      "file_classes": {
+        "skills/using-git-worktrees/SKILL.md": "tracked-both-changed"
+      }
+    },
+    "skills:using-superpowers": {
+      "scope": "skills",
+      "dominant_class": "tracked-both-changed",
+      "file_classes": {
+        "skills/using-superpowers/SKILL.md": "tracked-both-changed",
+        "skills/using-superpowers/references/codex-tools.md": "missing-supporting-file",
+        "skills/using-superpowers/references/copilot-tools.md": "upstream-only-new",
+        "skills/using-superpowers/references/gemini-tools.md": "upstream-only-new",
+        "skills/using-superpowers/references/pi-tools.md": "pi-only"
+      }
+    },
+    "skills:verification-before-completion": {
+      "scope": "skills",
+      "dominant_class": "tracked-with-local-edits",
+      "file_classes": {
+        "skills/verification-before-completion/SKILL.md": "tracked-with-local-edits"
+      }
+    },
+    "skills:writing-plans": {
+      "scope": "skills",
+      "dominant_class": "tracked-both-changed",
+      "file_classes": {
+        "skills/writing-plans/SKILL.md": "tracked-both-changed",
+        "skills/writing-plans/plan-document-reviewer-prompt.md": "tracked-upstream-updated"
+      }
+    },
+    "skills:writing-skills": {
+      "scope": "skills",
+      "dominant_class": "missing-supporting-file",
+      "file_classes": {
+        "skills/writing-skills/SKILL.md": "tracked-upstream-updated",
+        "skills/writing-skills/anthropic-best-practices.md": "tracked-upstream-updated",
+        "skills/writing-skills/examples/CLAUDE_MD_TESTING.md": "missing-supporting-file",
+        "skills/writing-skills/graphviz-conventions.dot": "tracked-clean",
+        "skills/writing-skills/persuasion-principles.md": "tracked-clean",
+        "skills/writing-skills/render-graphs.js": "missing-supporting-file",
+        "skills/writing-skills/testing-skills-with-subagents.md": "tracked-clean"
+      }
+    }
+  }
+}
