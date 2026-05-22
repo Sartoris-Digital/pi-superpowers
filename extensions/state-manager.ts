@@ -12,6 +12,8 @@ export default function (pi: ExtensionAPI) {
   let compatOk = false;
   let isDisabled = false;
 
+  // session_start now fires on startup, reload, new, resume, and fork (Pi 0.65+).
+  // Rebind stateDir and clean up stale entries on every session switch.
   pi.on("session_start", async (_event, ctx) => {
     // Check compatibility at registration time
     const compat = await ensureCompatible("state-manager");

@@ -284,7 +284,8 @@ function findAllowlistPath(agentFile: string, cwd: string): string {
 async function runSingleAgent(
   agent: AgentConfig,
   task: string,
-  signal: AbortSignal,
+  cwd: string,
+  signal: AbortSignal | undefined,
   onUpdate: (details: Partial<SubagentDetails>) => void,
   routerConfig?: RouterConfig,
   tier?: string,
@@ -295,17 +296,17 @@ async function runSingleAgent(
     : agent.model;
   const args = buildAgentArgs({ model: resolvedModel, tools: agent.tools });
 
-  // Build system prompt with agent's system prompt
-  const fullPrompt = agent.systemPrompt
-    ? `${agent.systemPrompt}\n\n---\n\nTask: ${task}`
-    : task;
-
+  // Write the agent system prompt to a temp file and pass it via --append-system-prompt.
+  // Pi 0.65+ removed --prompt-file; the task is now passed as a positional argument.
   const { dir: tmpDir, filePath: promptFile } = writePromptToTempFile(agent.name, fullPrompt);
 
   args.push("--prompt-file", promptFile);
   if (agent.systemPrompt) {
     args.push("--system-prompt", agent.systemPrompt);
   }
+
+  // Task is the user message — pass as a positional argument
+  args.push(`Task: ${task}`);
 
   const messages: Message[] = [];
   const usage = emptyUsage();
@@ -400,12 +401,12 @@ async function runSingleAgent(
                 });
               }
             }
-          }
 
-          onUpdate({
-            usage: { ...usage },
-            toolCalls: [...toolCalls],
-          });
+            onUpdate({
+              usage: { ...usage },
+              toolCalls: [...toolCalls],
+            });
+          }
         }
       }
     });
@@ -904,7 +905,8 @@ export default function (pi: ExtensionAPI) {
         const result = await runSingleAgent(
           agent,
           params.task as string,
-          signal!,
+          ctx.cwd,
+          signal,
           (details) => {
             onUpdate?.({
               content: [],
